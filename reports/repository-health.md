@@ -1,15 +1,15 @@
 # Repository Health Report
 
-Generated: 2026-12-24T18:29:06.071Z
+Generated: 2026-12-24T19:28:34.377Z
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
 | Total metadata entries | 300 |
-| Full-text acts | 72 |
-| Metadata-only acts | 228 |
-| Import log files | 331 |
+| Full-text acts | 73 |
+| Metadata-only acts | 227 |
+| Import log files | 332 |
 | Total relationship links | 562 |
 | Unique domains | 12 |
 | Unique issuers | 5 |
@@ -93,7 +93,7 @@ Generated: 2026-12-24T18:29:06.071Z
 | lege-196-2018 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
 | lege-204-2020 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | lege-207-2025 | ✗ | ✓ | ✓ | — | 1 | ✓ |
-| lege-212-2022 | ✗ | ✓ | ✓ | — | 6 | ✓ |
+| lege-212-2022 | ✓ | ✓ | ✓ | ✓ | 6 | ✓ |
 | lege-213-1998 | ✗ | ✓ | ✓ | — | 0 | ✓ |
 | lege-231-2017 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | lege-238-2024 | ✗ | ✓ | ✓ | — | 1 | ✓ |
@@ -391,7 +391,7 @@ Generated: 2026-12-24T18:29:06.071Z
 
 | Value | Count |
 | --- | --- |
-| metadata-only | 228 |
+| metadata-only | 227 |
 | full-text | 35 |
 | printable HTML → Markdown | 7 |
 | official printable HTML → Markdown | 6 |
@@ -404,6 +404,7 @@ Generated: 2026-12-24T18:29:06.071Z
 | Portal Legislativ forma printabila → text extract via curl → Markdown | 1 |
 | Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor și anexelor, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile | 1 |
 | Monitorul Oficial nr. 661/10.08.2026 → PDF text extraction → Markdown with stable article anchors | 1 |
+| Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile | 1 |
 | full official text HTML (Portal record 309285) -> Markdown; mechanically converted | 1 |
 | Portal Legislativ forma printabilă consolidată 2026 → text extract via Python HTML parser → Markdown | 1 |
 | Portal Legislativ forma printabilă consolidată (LEGE A) → extracție structurală HTML cu eliminarea elementelor UI ascunse → Markdown cu headings și ancore stabile | 1 |

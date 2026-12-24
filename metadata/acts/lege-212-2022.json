@@ -14,16 +14,16 @@
   "publication_date": "2022-07-14",
   "effective_date": "2022-07-29",
   "publication_medium": "monitorul-oficial",
-  "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/257526",
-  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/257526",
-  "official_source": "Portal Legislativ — forma publicată și formele consolidate/printabile ale Legii nr. 212/2022",
-  "version_kind": "original",
-  "last_checked": "2026-08-15",
-  "version": "Forma publicată în M.Of. nr. 708 din 14 iulie 2022; Portalul oferă și forme ulterioare consolidate.",
-  "article_count": 38,
+  "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/311798",
+  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/311798",
+  "official_source": "Portal Legislativ — forma consolidată la 19.08.2026; publicată inițial în Monitorul Oficial nr. 708 din 14 iulie 2022",
+  "version_kind": "consolidat",
+  "last_checked": "2026-12-24",
+  "version": "Forma consolidată la 19.08.2026; modificările ulterioare sunt păstrate în notele oficiale ale formei verificate.",
+  "article_count": 44,
   "annex_count": 0,
-  "import_method": "metadata-only",
-  "rights_note": "Textul integral nu este importat. Sursa oficială rămâne Portalul Legislativ. Art. 38 stabilește intrarea în vigoare la 15 zile de la publicare; effective_date este derivată mecanic ca 2022-07-29.",
+  "import_method": "Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile",
+  "rights_note": "Text oficial public reprodus din forma printabilă consolidată a Portalului Legislativ pentru referință. Forma verificată are 44 de articole și 0 anexe. Statusul rămâne unknown. Effective_date 2022-07-29 este susținută explicit de art. 38, care prevede intrarea în vigoare la 15 zile de la publicarea din 14.07.2022.",
   "related_acts": ["lege-10-1995", "normativ-p100-3-2019"],
   "amended_by": ["og-6-2023", "lege-243-2023", "lege-426-2023", "oug-82-2025"],
   "relationships": [
@@ -61,5 +61,5 @@
       "reviewed_at": "2026-08-15"
     }
   ],
-  "tags": ["lege", "risc-seismic", "consolidare", "cladiri-existente", "evaluare-seismica", "calitate-constructii"]
+  "tags": ["lege", "risc-seismic", "consolidare", "cladiri-existente", "evaluare-seismica", "calitate-constructii", "full-text"]
 }
