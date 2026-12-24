@@ -7,19 +7,21 @@ export function generateStaticParams() {
   return getActSlugs().map((slug) => ({ slug }))
 }
 
-export function generateMetadata({ params }) {
-  const act = getActBySlug(params.slug)
+export async function generateMetadata({ params }) {
+  const { slug } = await params
+  const act = getActBySlug(slug)
   if (!act) return {}
   return {
     title: `Proveniență ${act.shortTitle} | Legislație Construcții România`,
   }
 }
 
-export default function ProvenancePage({ params }) {
-  const act = getActBySlug(params.slug)
+export default async function ProvenancePage({ params }) {
+  const { slug } = await params
+  const act = getActBySlug(slug)
   if (!act) notFound()
 
-  const logs = getImportLogs(params.slug)
+  const logs = getImportLogs(slug)
   if (logs.length === 0) notFound()
 
   return (
@@ -32,7 +34,7 @@ export default function ProvenancePage({ params }) {
       <div className="breadcrumb">
         <a href="/legislation/">Index legislație</a>
         {' › '}
-        <a href={`/legislation/${params.slug}/`}>{act.shortTitle}</a>
+        <a href={`/legislation/${slug}/`}>{act.shortTitle}</a>
         {' › '}
         <span>Proveniență</span>
       </div>

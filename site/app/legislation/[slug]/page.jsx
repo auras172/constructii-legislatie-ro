@@ -7,8 +7,9 @@ export function generateStaticParams() {
   return getActSlugs().map((slug) => ({ slug }))
 }
 
-export function generateMetadata({ params }) {
-  const act = getActBySlug(params.slug)
+export async function generateMetadata({ params }) {
+  const { slug } = await params
+  const act = getActBySlug(slug)
   if (!act) return {}
   return {
     title: `${act.shortTitle} | Legislație Construcții România`,
@@ -67,8 +68,9 @@ function RelatedActsList({ slugs, allActs, relation }) {
   )
 }
 
-export default function ActPage({ params }) {
-  const act = getActBySlug(params.slug)
+export default async function ActPage({ params }) {
+  const { slug } = await params
+  const act = getActBySlug(slug)
   if (!act) notFound()
   const allActs = getActs()
   const hasRelations =
@@ -79,7 +81,7 @@ export default function ActPage({ params }) {
 
   const githubFileUrl = act.markdownPath
     ? `https://github.com/auras172/constructii-legislatie-ro/blob/main/${act.markdownPath}`
-    : `https://github.com/auras172/constructii-legislatie-ro/blob/main/metadata/acts/${params.slug}.json`
+    : `https://github.com/auras172/constructii-legislatie-ro/blob/main/metadata/acts/${slug}.json`
 
   return (
     <section className="page-shell narrow">
@@ -156,7 +158,7 @@ export default function ActPage({ params }) {
           Fișier pe GitHub ↗
         </a>
         {act.importLogPaths.length > 0 && (
-          <a className="button secondary" href={`/legislation/${params.slug}/provenance/`}>
+          <a className="button secondary" href={`/legislation/${slug}/provenance/`}>
             Proveniență
           </a>
         )}
