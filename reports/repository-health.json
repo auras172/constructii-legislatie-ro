@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T17:48:54.375Z",
+  "generated_at": "2026-12-24T18:29:06.071Z",
   "summary": {
     "total_metadata_entries": 300,
-    "total_full_text_acts": 71,
-    "total_metadata_only_acts": 229,
-    "total_import_logs": 330,
+    "total_full_text_acts": 72,
+    "total_metadata_only_acts": 228,
+    "total_import_logs": 331,
     "total_relationship_links": 562,
     "total_unique_domains": 12,
     "total_unique_issuers": 5
@@ -543,10 +543,10 @@
     },
     {
       "slug": "lege-121-2014",
-      "full_text": false,
+      "full_text": true,
       "metadata": true,
       "import_log": true,
-      "official_markers": null,
+      "official_markers": true,
       "relationships": 2,
       "provenance": true
     },
@@ -2771,7 +2771,7 @@
     },
     "import_methods": {
       "printable HTML → Markdown": 7,
-      "metadata-only": 229,
+      "metadata-only": 228,
       "Portal Legislativ forma printabilă (ordin) + anexă tehnică oficială → parser HTML structural → Markdown combinat": 1,
       "full-text": 35,
       "Portal Legislativ forme HTML oficiale (hotărâre + regulament separat) → extracție structurală mecanică → Markdown combinat": 3,
@@ -2779,6 +2779,7 @@
       "Portal Legislativ forma printabila → text extract via curl + Python HTML strip (br/p/div → newlines) → Markdown cu headings structurale": 1,
       "Portal Legislativ forma printabilă consolidată → extracție HTML structurală mecanică → Markdown cu headings și ancore stabile": 1,
       "Portal Legislativ forma printabila → text extract via curl → Markdown": 1,
+      "Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor și anexelor, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile": 1,
       "Monitorul Oficial nr. 661/10.08.2026 → PDF text extraction → Markdown with stable article anchors": 1,
       "full official text HTML (Portal record 309285) -> Markdown; mechanically converted": 1,
       "Portal Legislativ forma printabila (LEGE A) → text extract via curl + Python HTML strip → Markdown cu headings structurale": 4,
