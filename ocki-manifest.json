@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2026-12-24T17:49:36.910Z",
+  "generated_at": "2026-12-24T18:29:06.222Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -16,10 +16,10 @@
   },
   "content": {
     "acts_total": 300,
-    "acts_full_text": 71,
-    "acts_metadata_only": 229,
-    "article_anchors_total": 6681,
-    "import_logs_total": 330,
+    "acts_full_text": 72,
+    "acts_metadata_only": 228,
+    "article_anchors_total": 6704,
+    "import_logs_total": 331,
     "domains": [
       "anre",
       "autorizatii",
@@ -842,9 +842,9 @@
       "type": "lege",
       "domain": "nzeb",
       "status": "unknown",
-      "import_method": "metadata-only",
+      "import_method": "full-text",
       "article_count": 23,
-      "anchor_count": 0,
+      "anchor_count": 23,
       "file": "legi/lege-121-2014.md",
       "metadata_file": "metadata/acts/lege-121-2014.json"
     },

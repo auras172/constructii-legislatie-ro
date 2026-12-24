@@ -20,14 +20,14 @@
   "publication_date": "2014-08-01",
   "publication_medium": "monitorul-oficial",
   "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/263497",
-  "official_source": "Portal Legislativ — forma consolidată; publicată inițial în Monitorul Oficial nr. 574 din 1 august 2014",
+  "official_source": "Portal Legislativ — forma consolidată la 08.08.2026; publicată inițial în Monitorul Oficial nr. 574 din 1 august 2014",
   "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/263497",
   "version_kind": "consolidat",
-  "last_checked": "2026-08-16",
-  "version": "forma consolidată afișată de Portalul Legislativ; istoricul modificărilor este reflectat în notele oficiale ale formei verificate",
+  "last_checked": "2026-12-24",
+  "version": "Forma consolidată la 08.08.2026; istoricul modificărilor este reflectat în notele oficiale ale formei verificate.",
   "article_count": 23,
   "annex_count": 12,
-  "import_method": "metadata-only",
+  "import_method": "Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor și anexelor, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile",
   "relationships": [
     {
       "type": "references",
@@ -52,14 +52,15 @@
       "reviewed_at": "2026-08-16"
     }
   ],
-  "rights_note": "Import metadata-only. Portalul Legislativ rămâne sursa oficială. Forma verificată are 23 de blocuri de articole și 12 blocuri de anexe, inclusiv articole/anexe introduse prin modificări. Nu se înregistrează effective_date deoarece nu a fost identificată o clauză calendaristică globală explicită pentru intrarea în vigoare a legii. Nu se importă textul integral sau anexele.",
+  "rights_note": "Text oficial public reprodus din forma printabilă consolidată a Portalului Legislativ pentru referință. Forma verificată are 23 de articole și 12 anexe, inclusiv articole/anexe introduse prin modificări. Statusul rămâne unknown, iar effective_date este omisă deoarece nu a fost identificată o clauză calendaristică globală explicită pentru intrarea în vigoare a legii.",
   "tags": [
     "eficienta-energetica",
     "performanta-energetica",
     "cladiri",
     "energie",
     "renovare-energetica",
+    "nzeb",
     "lege",
-    "metadata-only"
+    "full-text"
   ]
 }
