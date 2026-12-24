@@ -611,7 +611,7 @@
       "type": "lege",
       "domain": "calitate",
       "status": "unknown",
-      "import_method": "metadata-only"
+      "import_method": "full-text"
     },
     {
       "id": "lege-213-1998",
