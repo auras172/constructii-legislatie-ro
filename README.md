@@ -15,7 +15,7 @@ See [INDEX.md](./INDEX.md) for the current corpus snapshot and navigation to the
 <!-- CORPUS_SNAPSHOT_START -->
 | Acts | Full-text | Metadata-only | Health | License | OCKI |
 |------|-----------|---------------|--------|---------|------|
-| [300](./INDEX.md) | 71 | 229 | [100/100](./reports/repository-health.md) | [MIT](./ocki-manifest.json) | [v1](./ocki-manifest.json) |
+| [300](./INDEX.md) | 72 | 228 | [100/100](./reports/repository-health.md) | [MIT](./ocki-manifest.json) | [v1](./ocki-manifest.json) |
 
 > Metadata records 202 acts as `unknown`. Health measures repository integrity and artifact consistency; it does not certify legal validity.
 > Graph: 300 nodes, 576 confirmed relationships, 48 auto-detected references, 0 unresolved.
