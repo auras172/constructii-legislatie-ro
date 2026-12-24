@@ -1,6 +1,6 @@
 # Scripts
 
-Validation scripts for local use and CI. Run from the repository root with Node 20+.
+Validation scripts for local use and CI. Run from the repository root with Node 24+.
 
 ## import-fulltext-scan.py
 
@@ -166,6 +166,20 @@ Reads all `metadata/acts/*.json`, `citations/citation-index.json`, `cross-refere
 
 Repository-level fields (name, owner, URL) are hardcoded — they don't change.
 Idempotent. Exits 0 always. Integrated into the CI validate workflow (runs last).
+
+## sync-corpus-index.mjs
+
+```sh
+node scripts/sync-corpus-index.mjs
+node scripts/sync-corpus-index.mjs --check
+```
+
+Reconciles the README snapshot, `INDEX.md`, and `docs/act-inventory.md` from the
+current metadata, official-text markers, manifest, health report, and graph.
+Full-text counts are based on the presence of both official-text markers and
+must match the generated manifest and health report. `--check` does not write
+files and exits non-zero if any generated snapshot has drifted. The validate
+workflow runs this check after generating the manifest.
 
 ## generate-graph.mjs
 
