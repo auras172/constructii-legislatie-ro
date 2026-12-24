@@ -48,6 +48,7 @@ După un merge de import:
    node scripts/generate-manifest.mjs
    node scripts/generate-changelog.mjs
    node scripts/generate-graph.mjs
+   node scripts/sync-corpus-index.mjs
    git diff --check
    ```
 
@@ -60,6 +61,7 @@ După un merge de import:
 - Nu reutiliza branchuri sau PR-uri închise/superseded.
 - Nu pretinde că Wiki-ul este actualizat dacă API-ul repository-ului răspunde `404`; păstrează procedura în `docs/`.
 - Verifică PR-urile cu `gh pr view`, `gh pr checks` și `mergeStateStatus` înainte de orice `merge-l`.
+- Snapshoturile README, INDEX și inventar sunt generate din repository cu `node scripts/sync-corpus-index.mjs`; CI le verifică prin `node scripts/sync-corpus-index.mjs --check`.
 
 ## Import handoff
 
@@ -78,6 +80,6 @@ Fiecare import rămâne un singur act, un branch și un PR. Handoff-ul trebuie s
 
 Oprește-te și raportează `HOLD` dacă există duplicate, surse insuficiente, conflicte nerezolvate, check-uri critice roșii, PR concurent pentru același act sau risc de suprascriere a muncii locale. Nu compensa lipsa dovezilor prin relații speculative, noduri pentru anexe sau date calculate neverificate.
 
-## Snapshot housekeeping 2026-08-31
+## Snapshot integrity
 
-La reconcilierea verificată în `origin/main@7a067ba1202fec50995fc08d8eeb616a64a7c9e0`, repository-ul conține 300 acte, 53 full-text, 247 metadata-only, 300 noduri și 569 relații confirmate; health 100/100, 0 warnings și 0 `needs_review`. `reports/repository-health.json` raportează separat 561 relationship links; această diferență față de graful confirmat trebuie păstrată explicită. Snapshotul este informativ și trebuie recalculat după fiecare merge.
+Nu copia manual cifre istorice în README, INDEX sau inventar. Generează snapshoturile din metadatele și artefactele commitului curent, apoi rulează verificatorul CI. Raportul de health numără `total_relationship_links` după câmpurile metadata, iar graph-ul numără `confirmed_edges`; sunt metrici distincte și nu trebuie prezentate ca același lucru. Scorul health este o măsură tehnică a repository-ului, nu o certificare a valabilității juridice.

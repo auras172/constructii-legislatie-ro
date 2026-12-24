@@ -47,3 +47,6 @@ jobs:
 
       - name: Generate OCKI manifest
         run: node scripts/generate-manifest.mjs
+
+      - name: Verify corpus index snapshots
+        run: node scripts/sync-corpus-index.mjs --check
