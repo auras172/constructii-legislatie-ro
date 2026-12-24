@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2026-09-06T19:45:24.894Z",
+  "generated_at": "2026-12-24T17:49:36.910Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -16,10 +16,10 @@
   },
   "content": {
     "acts_total": 300,
-    "acts_full_text": 70,
-    "acts_metadata_only": 230,
-    "article_anchors_total": 6614,
-    "import_logs_total": 329,
+    "acts_full_text": 71,
+    "acts_metadata_only": 229,
+    "article_anchors_total": 6681,
+    "import_logs_total": 330,
     "domains": [
       "anre",
       "autorizatii",
@@ -1284,9 +1284,9 @@
       "type": "lege",
       "domain": "urbanism",
       "status": "unknown",
-      "import_method": "metadata-only",
-      "article_count": 62,
-      "anchor_count": 0,
+      "import_method": "full-text",
+      "article_count": 67,
+      "anchor_count": 67,
       "file": "legi/lege-422-2001.md",
       "metadata_file": "metadata/acts/lege-422-2001.json"
     },
