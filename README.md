@@ -10,14 +10,16 @@
 
 `constructii-legislatie-ro` is a provenance-first knowledge repository for Romanian construction-related legislation, technical norms, metadata, relationships, citations, and validation artifacts. It is designed to be readable by humans, reviewable through Git, and usable by search systems, RAG pipelines, and AI agents without treating generated output as legal authority.
 
-See [INDEX.md](./INDEX.md) for the current legislation status matrix. International contributors can start with the short [English overview](./docs/overview.en.md).
+See [INDEX.md](./INDEX.md) for the current corpus snapshot and navigation to the complete act inventory. International contributors can start with the short [English overview](./docs/overview.en.md).
 
-<!-- Generated from reports/repository-health.json — update after running scripts/repository-health-report.mjs -->
+<!-- CORPUS_SNAPSHOT_START -->
 | Acts | Full-text | Metadata-only | Health | License | OCKI |
 |------|-----------|---------------|--------|---------|------|
-| [300](./INDEX.md) | 53 | 247 | [100/100](./reports/repository-health.md) | [MIT](./ocki-manifest.json) | [v1](./ocki-manifest.json) |
+| [300](./INDEX.md) | 71 | 229 | [100/100](./reports/repository-health.md) | [MIT](./ocki-manifest.json) | [v1](./ocki-manifest.json) |
 
-> Snapshot generated from the repository health report. Counts change as reviewed imports are merged.
+> Metadata records 202 acts as `unknown`. Health measures repository integrity and artifact consistency; it does not certify legal validity.
+> Graph: 300 nodes, 576 confirmed relationships, 48 auto-detected references, 0 unresolved.
+<!-- CORPUS_SNAPSHOT_END -->
 
 ## Why this project
 
@@ -149,7 +151,7 @@ Relationship fields and generated cross-reference artifacts help identify how ac
 
 ### Knowledge graph
 
-- `graph/graph.json` — node/edge graph (300 acts, 569 confirmed relationships, 0 needs_review); `confirmed` edges are sourced from reviewed metadata. Auto-detected references remain separate from confirmed graph edges.
+- `graph/graph.json` — node/edge graph; `confirmed` edges are sourced from reviewed metadata. Auto-detected references remain separate from confirmed graph edges. Current counts are in the generated snapshot above.
 - `graph/graph.mmd` — Mermaid diagram; `-->` confirmed, `-.->` needs\_review
 - Regenerate: `node scripts/generate-graph.mjs`
 - Specification: [docs/knowledge-graph-specification.md](./docs/knowledge-graph-specification.md)
