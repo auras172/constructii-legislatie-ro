@@ -18,11 +18,11 @@
   "official_source": "Portal Legislativ — Hotărârea Guvernului nr. 907 din 29 noiembrie 2016; publicată în Monitorul Oficial nr. 1.061 din 29 decembrie 2016",
   "official_detail_url": "https://legislatie.just.ro/Public/FormaPrintabila/00000G2MQL3S6JE63U01L6GROBR00WMR",
   "version_kind": "original",
-  "last_checked": "2026-08-16",
+  "last_checked": "2026-12-24",
   "version": "Forma originală oficială a hotărârii şi a anexelor; forma consolidată reflectă modificări ulterioare, inclusiv HG nr. 1.116/2023, care nu este creată ca nod în acest import",
   "article_count": 18,
   "annex_count": 11,
-  "import_method": "metadata-only",
+  "import_method": "full-text",
   "relationships": [
     {
       "type": "references",
@@ -47,6 +47,6 @@
       "reviewed_at": "2026-08-16"
     }
   ],
-  "rights_note": "Forma originală a HG 907/2016 are 18 articole şi 11 anexe. Portalul indică intrarea în vigoare la 27 februarie 2017 în rezultatul oficial al publicaţiei; effective_date este preluată explicit din acel câmp. Forma consolidată afişează modificări ulterioare, inclusiv HG nr. 1.116/2023, documentată extern fără nod sau relaţie. Legea nr. 500/2002, Legea nr. 273/2006, OUG nr. 80/2016 şi Legea nr. 304/2004 sunt citate, dar ţintele nu există local şi nu sunt create. Anexele nu sunt importate ca text integral sau noduri separate.",
-  "tags": ["guvern", "investitii-publice", "documentatii-tehnico-economice", "constructii", "metadata-only"]
+  "rights_note": "Forma originală oficială a HG 907/2016 este importată integral din forma printabilă indicată de Portal, cu toate cele 18 articole şi 11 anexe. Structura originală şi formularele/tabelele sunt păstrate din HTML-ul oficial; scriptul Cloudflare adăugat după conţinutul actului nu este inclus. Portalul indică intrarea în vigoare la 27 februarie 2017 în rezultatul oficial al publicaţiei; effective_date este preluată explicit din acel câmp. Modificările ulterioare din forma consolidată, inclusiv HG nr. 1.116/2023, nu sunt amestecate în textul original. Legea nr. 500/2002, Legea nr. 273/2006, OUG nr. 80/2016 şi Legea nr. 304/2004 sunt citate, dar ţintele nu există local şi nu sunt create. official text SHA-256: c8ffcc29ce6cfe24676238f201facc1c70f9834fc54933745ad008d7d9e98f73.",
+  "tags": ["guvern", "investitii-publice", "documentatii-tehnico-economice", "constructii"]
 }

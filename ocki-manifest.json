@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2026-12-24T19:45:37.151Z",
+  "generated_at": "2026-12-24T23:09:32.502Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -16,10 +16,10 @@
   },
   "content": {
     "acts_total": 300,
-    "acts_full_text": 73,
-    "acts_metadata_only": 227,
-    "article_anchors_total": 6748,
-    "import_logs_total": 332,
+    "acts_full_text": 74,
+    "acts_metadata_only": 226,
+    "article_anchors_total": 6766,
+    "import_logs_total": 333,
     "domains": [
       "anre",
       "autorizatii",
@@ -712,9 +712,9 @@
       "type": "hotarare",
       "domain": "urbanism",
       "status": "unknown",
-      "import_method": "metadata-only",
+      "import_method": "full-text",
       "article_count": 18,
-      "anchor_count": 0,
+      "anchor_count": 18,
       "file": "legi/hg-907-2016.md",
       "metadata_file": "metadata/acts/hg-907-2016.json"
     },
