@@ -1,15 +1,15 @@
 # Repository Health Report
 
-Generated: 2026-12-24T19:45:37.008Z
+Generated: 2026-12-24T23:09:32.321Z
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
 | Total metadata entries | 300 |
-| Full-text acts | 73 |
-| Metadata-only acts | 227 |
-| Import log files | 332 |
+| Full-text acts | 74 |
+| Metadata-only acts | 226 |
+| Import log files | 333 |
 | Total relationship links | 562 |
 | Unique domains | 12 |
 | Unique issuers | 5 |
@@ -67,7 +67,7 @@ Generated: 2026-12-24T19:45:37.008Z
 | hg-866-2016 | ✗ | ✓ | ✓ | — | 2 | ✓ |
 | hg-867-2016 | ✗ | ✓ | ✓ | — | 3 | ✓ |
 | hg-90-2008 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
-| hg-907-2016 | ✗ | ✓ | ✓ | — | 2 | ✓ |
+| hg-907-2016 | ✓ | ✓ | ✓ | ✓ | 2 | ✓ |
 | hg-925-1995 | ✗ | ✓ | ✓ | — | 2 | ✓ |
 | hg-925-2006 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | hg-932-2007 | ✗ | ✓ | ✓ | — | 1 | ✓ |
@@ -391,8 +391,8 @@ Generated: 2026-12-24T19:45:37.008Z
 
 | Value | Count |
 | --- | --- |
-| metadata-only | 227 |
-| full-text | 35 |
+| metadata-only | 226 |
+| full-text | 36 |
 | printable HTML → Markdown | 7 |
 | official printable HTML → Markdown | 6 |
 | Portal Legislativ forma printabila (LEGE A) → text extract via curl + Python HTML strip → Markdown cu headings structurale | 4 |
