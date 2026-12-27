@@ -276,13 +276,12 @@
     {
       "slug": "lege-18-1991",
       "baseline_status": "unknown",
-      "review_state": "source_unavailable",
-      "attempted_urls": [
-        "https://legislatie.just.ro/Public/DetaliiDocument/148079",
-        "https://legislatie.just.ro/Public/DetaliiDocumentAfis/148079"
-      ],
-      "checked_at_utc": "2026-12-27T23:42:12Z",
-      "reason": "Portal Legislativ returned HTTP 502 (Bad gateway, sha256 e86c9a1534ddecd30950522638fdffa288a06ca05fcf2ba3c6bcda754209e0d8) via audit-source-url.mjs and HTTP 429 on retry for both detail and printable URLs; no other allowlisted authority provided an official status record."
+      "review_state": "complete",
+      "conclusion": "active",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/258913",
+      "checked_at_utc": "2026-12-27T23:53:12Z",
+      "source_reference": "LEGE (A) 18 19/02/1991 - Portal Legislativ; Forma consolidata, istoric consolidari pana la 10.04.2026 (DetaliiDocument/258913).",
+      "justification": "Portal Legislativ marcheaza actul cu indicativul (A) (activ) si afiseaza forma consolidata in vigoare a Legii nr. 18/1991 (republicata in M.Of. nr. 1/1998, cu consolidari pana la 10.04.2026); URL-ul anterior 148079 a returnat HTTP 502/429."
     },
     {
       "slug": "lege-184-2001",

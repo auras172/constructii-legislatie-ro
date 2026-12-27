@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2026-12-27T21:25:52.900Z",
+  "generated_at": "2026-12-27T23:54:35.619Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -958,7 +958,7 @@
       "short_title": "Legea 18/1991 — fondul funciar",
       "type": "lege",
       "domain": "urbanism",
-      "status": "unknown",
+      "status": "active",
       "import_method": "full-text",
       "article_count": 117,
       "anchor_count": 117,
