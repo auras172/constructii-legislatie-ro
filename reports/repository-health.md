@@ -1,15 +1,15 @@
 # Repository Health Report
 
-Generated: 2026-12-24T23:09:32.321Z
+Generated: 2026-12-27T21:25:52.806Z
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
 | Total metadata entries | 300 |
-| Full-text acts | 74 |
-| Metadata-only acts | 226 |
-| Import log files | 333 |
+| Full-text acts | 75 |
+| Metadata-only acts | 225 |
+| Import log files | 334 |
 | Total relationship links | 562 |
 | Unique domains | 12 |
 | Unique issuers | 5 |
@@ -72,7 +72,7 @@ Generated: 2026-12-24T23:09:32.321Z
 | hg-925-2006 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | hg-932-2007 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | lege-10-1995 | ✓ | ✓ | ✓ | ✓ | 15 | ✓ |
-| lege-100-2016 | ✗ | ✓ | ✓ | — | 0 | ✓ |
+| lege-100-2016 | ✓ | ✓ | ✓ | ✓ | 0 | ✓ |
 | lege-101-2016 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | lege-107-1996 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
 | lege-111-1996 | ✗ | ✓ | ✓ | — | 1 | ✓ |
@@ -391,7 +391,7 @@ Generated: 2026-12-24T23:09:32.321Z
 
 | Value | Count |
 | --- | --- |
-| metadata-only | 226 |
+| metadata-only | 225 |
 | full-text | 36 |
 | printable HTML → Markdown | 7 |
 | official printable HTML → Markdown | 6 |
@@ -402,6 +402,7 @@ Generated: 2026-12-24T23:09:32.321Z
 | Portal Legislativ forma printabila → text extract via curl + Python HTML strip (br/p/div → newlines) → Markdown cu headings structurale | 1 |
 | Portal Legislativ forma printabilă consolidată → extracție HTML structurală mecanică → Markdown cu headings și ancore stabile | 1 |
 | Portal Legislativ forma printabila → text extract via curl → Markdown | 1 |
+| structural recursive HTML extraction from official printable form, including Markdown tables | 1 |
 | Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor și anexelor, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile | 1 |
 | Monitorul Oficial nr. 661/10.08.2026 → PDF text extraction → Markdown with stable article anchors | 1 |
 | structural recursive HTML extraction from official printable form | 1 |

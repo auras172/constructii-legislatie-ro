@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T23:09:32.321Z",
+  "generated_at": "2026-12-27T21:25:52.806Z",
   "summary": {
     "total_metadata_entries": 300,
-    "total_full_text_acts": 74,
-    "total_metadata_only_acts": 226,
-    "total_import_logs": 333,
+    "total_full_text_acts": 75,
+    "total_metadata_only_acts": 225,
+    "total_import_logs": 334,
     "total_relationship_links": 562,
     "total_unique_domains": 12,
     "total_unique_issuers": 5
@@ -498,10 +498,10 @@
     },
     {
       "slug": "lege-100-2016",
-      "full_text": false,
+      "full_text": true,
       "metadata": true,
       "import_log": true,
-      "official_markers": null,
+      "official_markers": true,
       "relationships": 0,
       "provenance": true
     },
@@ -2771,7 +2771,7 @@
     },
     "import_methods": {
       "printable HTML → Markdown": 7,
-      "metadata-only": 226,
+      "metadata-only": 225,
       "Portal Legislativ forma printabilă (ordin) + anexă tehnică oficială → parser HTML structural → Markdown combinat": 1,
       "full-text": 36,
       "Portal Legislativ forme HTML oficiale (hotărâre + regulament separat) → extracție structurală mecanică → Markdown combinat": 3,
@@ -2779,6 +2779,7 @@
       "Portal Legislativ forma printabila → text extract via curl + Python HTML strip (br/p/div → newlines) → Markdown cu headings structurale": 1,
       "Portal Legislativ forma printabilă consolidată → extracție HTML structurală mecanică → Markdown cu headings și ancore stabile": 1,
       "Portal Legislativ forma printabila → text extract via curl → Markdown": 1,
+      "structural recursive HTML extraction from official printable form, including Markdown tables": 1,
       "Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor și anexelor, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile": 1,
       "Monitorul Oficial nr. 661/10.08.2026 → PDF text extraction → Markdown with stable article anchors": 1,
       "structural recursive HTML extraction from official printable form": 1,
