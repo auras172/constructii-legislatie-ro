@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:03:01.147Z",
+  "generated_at": "2026-12-27T21:25:53.671Z",
   "months": [
     {
       "month": "2026-12",
@@ -16,6 +16,7 @@
         "fix: address HG 907 review findings (#674)"
       ],
       "misc": [
+        "feat(full-text): upgrade Legea 100/2016",
         "fix(full-text): remove HG 907 display-only ellipses (#675)",
         "Merge pull request #672 from auras172/codex/security-dependabot-sharp-brace-expansion-v2",
         "fix(deps): remediate sharp and brace-expansion advisories",
