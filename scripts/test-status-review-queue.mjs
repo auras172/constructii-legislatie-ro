@@ -137,6 +137,30 @@ withFixture(({ root }) => {
   if (review.length !== 1 || review[0].slug !== 'ordin-review') {
     throw new Error('state filter must select the requested review state')
   }
+  const complete = JSON.parse(run(root, ['--state=complete', '--limit=1'])).next_batch
+  if (complete.length !== 1 || complete[0].slug !== 'hg-confirmed-unknown') {
+    throw new Error('state filter must select complete entries')
+  }
+  const unavailable = JSON.parse(run(root, ['--state=source_unavailable', '--limit=1'])).next_batch
+  if (unavailable.length !== 1 || unavailable[0].slug !== 'normativ-unavailable') {
+    throw new Error('state filter must select source_unavailable entries')
+  }
+})
+
+withFixture(({ root }) => {
+  fs.writeFileSync(path.join(root, 'metadata', 'acts', 'lege-untracked.json'), JSON.stringify({
+    title: 'Untracked unknown law',
+    type: 'lege',
+    status: 'unknown',
+    issue_date: '2020-01-01',
+  }))
+  const output = JSON.parse(run(root, ['--limit=10']))
+  if (output.untracked_unknown !== 1) {
+    throw new Error(`expected untracked_unknown to be 1, got ${output.untracked_unknown}`)
+  }
+  if (output.next_batch.some((item) => item.slug === 'lege-untracked')) {
+    throw new Error('untracked unknown acts must not appear in the frozen cohort queue')
+  }
 })
 
 withFixture(({ root, ledger }) => {
@@ -187,6 +211,60 @@ withFixture(({ root, ledger }) => {
   ledger.entries[5].source_reference = '   '
   writeLedger(root, ledger)
   expectFailure(root, /source_reference identifier or passage is required/)
+})
+
+withFixture(({ root, ledger }) => {
+  ledger.entries[6].source_urls = []
+  writeLedger(root, ledger)
+  expectFailure(root, /at least one URL is required/)
+})
+
+withFixture(({ root, ledger }) => {
+  ledger.entries[6].source_urls = [
+    'https://legislatie.just.ro/Public/DetaliiDocument/2',
+    'https://legislatie.just.ro/Public/DetaliiDocument/2',
+  ]
+  writeLedger(root, ledger)
+  expectFailure(root, /duplicate URL/)
+})
+
+withFixture(({ root, ledger }) => {
+  ledger.entries[6].extra_field = 'unexpected'
+  writeLedger(root, ledger)
+  expectFailure(root, /expected exactly these fields/)
+})
+
+withFixture(({ root, ledger }) => {
+  delete ledger.entries[6].reason
+  writeLedger(root, ledger)
+  expectFailure(root, /expected exactly these fields/)
+})
+
+withFixture(({ root, ledger }) => {
+  ledger.entries[7].attempted_urls = []
+  writeLedger(root, ledger)
+  expectFailure(root, /at least one URL is required/)
+})
+
+withFixture(({ root, ledger }) => {
+  ledger.entries[7].attempted_urls = [
+    'https://legislatie.just.ro/Public/DetaliiDocument/4',
+    'https://legislatie.just.ro/Public/DetaliiDocument/4',
+  ]
+  writeLedger(root, ledger)
+  expectFailure(root, /duplicate URL/)
+})
+
+withFixture(({ root, ledger }) => {
+  ledger.entries[7].extra_field = 'unexpected'
+  writeLedger(root, ledger)
+  expectFailure(root, /expected exactly these fields/)
+})
+
+withFixture(({ root, ledger }) => {
+  ledger.entries[7].reason = '   '
+  writeLedger(root, ledger)
+  expectFailure(root, /reason is required/)
 })
 
 withFixture(({ root }) => {
