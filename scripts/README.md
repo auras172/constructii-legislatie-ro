@@ -181,6 +181,47 @@ must match the generated manifest and health report. `--check` does not write
 files and exits non-zero if any generated snapshot has drifted. The validate
 workflow runs this check after generating the manifest.
 
+## verify-status-review-queue.mjs
+
+```sh
+node scripts/test-status-review-queue.mjs
+node scripts/verify-status-review-queue.mjs --limit=10
+node scripts/verify-status-review-queue.mjs --state=needs_review --limit=10
+```
+
+Reads `status-verification/ledger.json` and `metadata/acts/` only. It does not
+write files or access the network. The ledger freezes the initial cohort and
+baseline commit `9b7ab18b159d46674ab72bbbbf6896e34c75a8e6`; the first cohort
+contains 202 acts whose metadata status was `unknown` at that baseline.
+
+The default batch contains only `pending` entries. `--state` can select
+`pending`, `complete`, `needs_review`, or `source_unavailable`; `--limit` must
+be a positive integer. Priority is by metadata type (`lege`, `ordonanta`,
+`hotarare`, `ordin`, `normativ`, `ghid`, `procedura`), then by `issue_date`
+oldest first (missing dates last), then by slug. Dates must be complete valid
+`YYYY-MM-DD` dates; partial dates are rejected.
+
+Ledger entries record `baseline_status` separately from `review_state`:
+
+- `pending` has no conclusion or evidence fields.
+- `complete` requires a conclusion matching the current metadata status, an
+  official absolute HTTP(S) source URL, an ISO-8601 UTC check time, a
+  `source_reference` identifier or passage, and a short justification. A
+  completed conclusion of `unknown`
+  means the official-source review was completed and did not establish another
+  status; it is not the same as `pending`.
+- `needs_review` requires source URLs, a UTC check time, and a reason. It has no
+  conclusion and must leave metadata at its baseline status.
+- `source_unavailable` requires attempted URLs, a UTC check time, and a reason.
+  It has no conclusion and must leave metadata at its baseline status.
+
+The script fails on duplicate or missing slugs, malformed entries, invalid
+types or dates, and status drift in either direction. It reports review-state
+and conclusion counts separately, current metadata counts, per-type progress,
+untracked `unknown` acts outside the frozen cohort, and the selected next batch.
+The queue is organizational only: its priority order is not legal evidence, and
+the script does not determine legal status.
+
 ## generate-graph.mjs
 
 ```sh
