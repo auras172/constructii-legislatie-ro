@@ -276,7 +276,13 @@
     {
       "slug": "lege-18-1991",
       "baseline_status": "unknown",
-      "review_state": "pending"
+      "review_state": "source_unavailable",
+      "attempted_urls": [
+        "https://legislatie.just.ro/Public/DetaliiDocument/148079",
+        "https://legislatie.just.ro/Public/DetaliiDocumentAfis/148079"
+      ],
+      "checked_at_utc": "2026-12-27T23:42:12Z",
+      "reason": "Portal Legislativ returned HTTP 502 (Bad gateway, sha256 e86c9a1534ddecd30950522638fdffa288a06ca05fcf2ba3c6bcda754209e0d8) via audit-source-url.mjs and HTTP 429 on retry for both detail and printable URLs; no other allowlisted authority provided an official status record."
     },
     {
       "slug": "lege-184-2001",
