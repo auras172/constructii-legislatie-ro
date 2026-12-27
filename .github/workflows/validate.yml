@@ -27,6 +27,12 @@ jobs:
       - name: Validate metadata
         run: node scripts/validate-metadata.mjs
 
+      - name: Test status review queue
+        run: node scripts/test-status-review-queue.mjs
+
+      - name: Verify status review queue
+        run: node scripts/verify-status-review-queue.mjs --limit=10
+
       - name: Check Markdown hygiene
         run: node scripts/check-markdown-hygiene.mjs
 
