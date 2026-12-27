@@ -208,6 +208,21 @@ withFixture(({ root, ledger }) => {
 })
 
 withFixture(({ root, ledger }) => {
+  ledger.entries[5].source_url = 'https://www.monitoruloficial.ro/monitorul-oficial-test'
+  writeLedger(root, ledger)
+  const output = JSON.parse(run(root, ['--state=complete', '--limit=1']))
+  if (output.complete_unknown_confirmed !== 1) {
+    throw new Error('approved official authority subdomain must be accepted for complete entries')
+  }
+})
+
+withFixture(({ root, ledger }) => {
+  ledger.entries[5].source_url = 'https://example.com/unofficial'
+  writeLedger(root, ledger)
+  expectFailure(root, /host is not in the official source allowlist/)
+})
+
+withFixture(({ root, ledger }) => {
   ledger.entries[5].source_reference = '   '
   writeLedger(root, ledger)
   expectFailure(root, /source_reference identifier or passage is required/)
@@ -257,6 +272,12 @@ withFixture(({ root, ledger }) => {
 
 withFixture(({ root, ledger }) => {
   ledger.entries[7].extra_field = 'unexpected'
+  writeLedger(root, ledger)
+  expectFailure(root, /expected exactly these fields/)
+})
+
+withFixture(({ root, ledger }) => {
+  delete ledger.entries[7].reason
   writeLedger(root, ledger)
   expectFailure(root, /expected exactly these fields/)
 })

@@ -2,6 +2,7 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
+import { isOfficialSourceUrl } from './official-source-authorities.mjs'
 
 const REVIEW_STATES = ['pending', 'complete', 'needs_review', 'source_unavailable']
 const STATUSES = ['active', 'repealed', 'partially_repealed', 'unknown']
@@ -123,6 +124,9 @@ function validateEntry(entry, index) {
     exactKeys(entry, ['slug', 'baseline_status', 'review_state', 'conclusion', 'source_url', 'checked_at_utc', 'source_reference', 'justification'], label)
     if (!STATUSES.includes(entry.conclusion)) fail(`${label} (${entry.slug}): invalid conclusion`)
     validateUrl(entry.source_url, `${label} (${entry.slug}).source_url`)
+    if (!isOfficialSourceUrl(entry.source_url)) {
+      fail(`${label} (${entry.slug}).source_url: host is not in the official source allowlist`)
+    }
     if (!isValidUtcTimestamp(entry.checked_at_utc)) fail(`${label} (${entry.slug}): checked_at_utc must be a valid ISO-8601 UTC timestamp ending in Z`)
     if (!isNonEmptyString(entry.source_reference)) fail(`${label} (${entry.slug}): source_reference identifier or passage is required`)
     if (!isNonEmptyString(entry.justification)) fail(`${label} (${entry.slug}): justification is required`)

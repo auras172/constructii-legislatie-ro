@@ -195,9 +195,13 @@ baseline commit `9b7ab18b159d46674ab72bbbbf6896e34c75a8e6`; the first cohort
 contains 202 acts whose metadata status was `unknown` at that baseline.
 The script validates that pinned registry and its consistency with current
 metadata; it does not reconstruct the cohort from the historical Git commit.
-Likewise, source URLs are syntax-checked as HTTP(S), but their authority is not
-machine-verified. A human auditor must confirm the source is official and record
-that evidence; this tool does not independently audit legal provenance.
+For `complete` entries, `source_url` must also match the shared official-source
+authority allowlist in `scripts/official-source-authorities.mjs` (the same rules
+used by `scripts/audit-source-url.mjs`: `legislatie.just.ro`,
+`monitoruloficial.ro`, `mdlpa.ro`, `iscir.ro`, `anre.ro`, `igsu.ro`, `asro.ro`,
+`mmediu.ro`, `anap.gov.ro`, and `isc.gov.ro`). A human auditor must still confirm
+the exact page and passage establish the recorded status; this tool does not
+independently fetch or certify legal provenance.
 
 The default batch contains only `pending` entries. `--state` can select
 `pending`, `complete`, `needs_review`, or `source_unavailable`; `--limit` must
