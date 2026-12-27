@@ -1,6 +1,74 @@
 {
-  "generated_at": "2026-09-05T12:11:19.347Z",
+  "generated_at": "2026-12-27T21:03:01.147Z",
   "months": [
+    {
+      "month": "2026-12",
+      "label": "December 2026",
+      "legislation_added": [],
+      "infrastructure": [],
+      "documentation": [
+        "docs: add security vulnerability reporting policy (#678)",
+        "docs: document contributor validation workflow (#677)",
+        "docs: refresh corpus snapshots after full-text merge (#667)",
+        "docs: reconcile corpus snapshots and inventory (#660)"
+      ],
+      "fixes": [
+        "fix: address HG 907 review findings (#674)"
+      ],
+      "misc": [
+        "fix(full-text): remove HG 907 display-only ellipses (#675)",
+        "Merge pull request #672 from auras172/codex/security-dependabot-sharp-brace-expansion-v2",
+        "fix(deps): remediate sharp and brace-expansion advisories",
+        "Merge pull request #670 from auras172/codex/full-text-lege-212-2022-v4",
+        "Merge pull request #669 from auras172/codex/fix-async-legislation-params-pr",
+        "docs(import-log): include article 23^1 in structure list",
+        "fix(full-text): correct contractelor in Legea 212/2022",
+        "fix(site): await async legislation route params",
+        "Merge origin/main into full-text upgrade",
+        "feat(full-text): upgrade Legea 212/2022 v2",
+        "feat(full-text): upgrade Legea 121/2014 (#658)",
+        "Merge pull request #654 from auras172/codex/full-text-lege-422-2001",
+        "fix(full-text): restore Article 13 enumeration",
+        "fix(import-log): use validator hash key",
+        "fix(import-log): record official text hash",
+        "docs(import-log): link Legea 422 hash audit",
+        "fix(full-text): keep metadata schema compatible",
+        "Merge remote-tracking branch 'origin/main' into codex/full-text-lege-422-2001",
+        "feat(full-text): upgrade Legea 422/2001",
+        "Merge pull request #653 from auras172/dependabot/npm_and_yarn/site/npm_and_yarn-678b280d76",
+        "Merge pull request #652 from auras172/codex/ci-node-24",
+        "chore(deps-dev): bump cross-spawn",
+        "ci: migrate workflows to Node 24",
+        "Merge pull request #651 from auras172/dependabot/npm_and_yarn/site/npm_and_yarn-41d2db31bb",
+        "chore(deps): bump minimatch"
+      ]
+    },
+    {
+      "month": "2026-11",
+      "label": "November 2026",
+      "legislation_added": [],
+      "infrastructure": [],
+      "documentation": [],
+      "fixes": [],
+      "misc": [
+        "Merge pull request #650 from auras172/dependabot/npm_and_yarn/site/npm_and_yarn-d18692204a",
+        "chore(deps): bump next",
+        "Merge pull request #649 from auras172/dependabot/npm_and_yarn/site/npm_and_yarn-501f592bae"
+      ]
+    },
+    {
+      "month": "2026-10",
+      "label": "October 2026",
+      "legislation_added": [],
+      "infrastructure": [],
+      "documentation": [],
+      "fixes": [],
+      "misc": [
+        "chore(deps): bump source-map-js",
+        "Merge pull request #648 from auras172/dependabot/npm_and_yarn/site/npm_and_yarn-d691f0625c",
+        "chore(deps): bump next"
+      ]
+    },
     {
       "month": "2026-09",
       "label": "September 2026",
@@ -9,6 +77,26 @@
       "documentation": [],
       "fixes": [],
       "misc": [
+        "Merge pull request #647 from auras172/codex/security-dependabot-2026-09-reconciled",
+        "fix(site): consolidate dependency security updates",
+        "Merge pull request #643 from auras172/codex/full-text-ordin-anre-20-2025",
+        "Merge pull request #645 from auras172/vercel/install-vercel-speed-insights-iss32h",
+        "Install Vercel Speed Insights package",
+        "feat(full-text): upgrade Ordin ANRE 20/2025",
+        "Merge pull request #642 from auras172/codex/full-text-ordin-anre-53-2024",
+        "feat(full-text): upgrade Ordin ANRE 53/2024",
+        "Merge pull request #641 from auras172/codex/full-text-ordin-anre-70-2023",
+        "feat(full-text): upgrade Ordin ANRE 70/2023",
+        "Merge pull request #640 from auras172/codex/full-text-ordin-anre-4-2023",
+        "feat(full-text): upgrade Ordin ANRE 4/2023",
+        "Merge pull request #639 from auras172/codex/full-text-ordin-anre-17-2022",
+        "feat(full-text): upgrade Ordin ANRE 17/2022",
+        "Merge pull request #638 from auras172/codex/full-text-ordin-anre-133-2022",
+        "feat(full-text): upgrade Ordin ANRE 133/2022",
+        "Merge pull request #637 from auras172/codex/full-text-ordin-anre-81-2022",
+        "feat(full-text): upgrade Ordin ANRE 81/2022",
+        "Merge pull request #636 from auras172/codex/full-text-ordin-mai-180-2022",
+        "feat: import full text Ordin MAI 180/2022",
         "Merge pull request #635 from auras172/codex/full-text-lege-33-1994",
         "feat: import full text Legea 33/1994",
         "Merge pull request #634 from auras172/codex/full-text-lege-184-2001",
