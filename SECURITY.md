@@ -4,7 +4,7 @@
 
 Please report suspected security vulnerabilities privately through GitHub's **Report a vulnerability** option on this repository's Security page. Do not disclose vulnerability details in a public issue, discussion, pull request, or other public channel.
 
-If the private reporting option is unavailable to you, do not post exploit details publicly. Contact the repository owner privately through GitHub and ask for a secure reporting route without including sensitive details in that initial message.
+If the private reporting option is unavailable, follow any other instructions in this policy. If no secure reporting route is listed, open a public issue asking the maintainers for their preferred security contact. Do not include vulnerability details, exploit steps, or sensitive information in that issue.
 
 ## What to include
 
