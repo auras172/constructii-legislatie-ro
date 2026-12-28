@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2026-12-28T22:22:59.383Z",
+  "generated_at": "2026-12-28T23:02:29.063Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -16,10 +16,10 @@
   },
   "content": {
     "acts_total": 300,
-    "acts_full_text": 78,
-    "acts_metadata_only": 222,
-    "article_anchors_total": 7043,
-    "import_logs_total": 337,
+    "acts_full_text": 79,
+    "acts_metadata_only": 221,
+    "article_anchors_total": 7062,
+    "import_logs_total": 338,
     "domains": [
       "anre",
       "autorizatii",
@@ -751,9 +751,9 @@
       "type": "hotarare",
       "domain": "urbanism",
       "status": "unknown",
-      "import_method": "metadata-only",
+      "import_method": "full-text",
       "article_count": 1,
-      "anchor_count": 0,
+      "anchor_count": 19,
       "file": "legi/hg-932-2007.md",
       "metadata_file": "metadata/acts/hg-932-2007.json"
     },

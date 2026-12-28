@@ -1,15 +1,15 @@
 # Repository Health Report
 
-Generated: 2026-12-28T22:22:59.229Z
+Generated: 2026-12-28T23:02:28.918Z
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
 | Total metadata entries | 300 |
-| Full-text acts | 78 |
-| Metadata-only acts | 222 |
-| Import log files | 337 |
+| Full-text acts | 79 |
+| Metadata-only acts | 221 |
+| Import log files | 338 |
 | Total relationship links | 562 |
 | Unique domains | 12 |
 | Unique issuers | 5 |
@@ -70,7 +70,7 @@ Generated: 2026-12-28T22:22:59.229Z
 | hg-907-2016 | ✓ | ✓ | ✓ | ✓ | 2 | ✓ |
 | hg-925-1995 | ✗ | ✓ | ✓ | — | 2 | ✓ |
 | hg-925-2006 | ✗ | ✓ | ✓ | — | 1 | ✓ |
-| hg-932-2007 | ✗ | ✓ | ✓ | — | 1 | ✓ |
+| hg-932-2007 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
 | lege-10-1995 | ✓ | ✓ | ✓ | ✓ | 15 | ✓ |
 | lege-100-2016 | ✓ | ✓ | ✓ | ✓ | 0 | ✓ |
 | lege-101-2016 | ✗ | ✓ | ✓ | — | 1 | ✓ |
@@ -391,12 +391,13 @@ Generated: 2026-12-28T22:22:59.229Z
 
 | Value | Count |
 | --- | --- |
-| metadata-only | 222 |
+| metadata-only | 221 |
 | full-text | 36 |
 | printable HTML → Markdown | 7 |
 | official printable HTML → Markdown | 6 |
 | Portal Legislativ forma printabila (LEGE A) → text extract via curl + Python HTML strip → Markdown cu headings structurale | 4 |
 | Portal Legislativ forme HTML oficiale (hotărâre + regulament separat) → extracție structurală mecanică → Markdown combinat | 3 |
+| official printable structural HTML → Markdown | 2 |
 | Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor și notelor oficiale, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile | 2 |
 | Portal Legislativ forma printabilă (ordin) + anexă tehnică oficială → parser HTML structural → Markdown combinat | 1 |
 | Portal Legislativ forma printabila (HG A) → text extract via curl + Python HTML strip → Markdown cu headings structurale | 1 |
@@ -407,7 +408,6 @@ Generated: 2026-12-28T22:22:59.229Z
 | Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor și anexelor, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile | 1 |
 | Monitorul Oficial nr. 661/10.08.2026 → PDF text extraction → Markdown with stable article anchors | 1 |
 | structural recursive HTML extraction from official printable form | 1 |
-| official printable structural HTML → Markdown | 1 |
 | full official text HTML (Portal record 309285) -> Markdown; mechanically converted | 1 |
 | Portal Legislativ forma printabilă consolidată 2026 → text extract via Python HTML parser → Markdown | 1 |
 | Portal Legislativ forma printabilă consolidată (LEGE A) → extracție structurală HTML cu eliminarea elementelor UI ascunse → Markdown cu headings și ancore stabile | 1 |
