@@ -19,15 +19,16 @@
   "publication_date": "2010-12-20",
   "publication_medium": "monitorul-oficial",
   "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/306814",
-  "official_source": "Portal Legislativ — legislatie.just.ro; publicată inițial în Monitorul Oficial nr. 853 din 20 decembrie 2010",
+  "official_source": "Portal Legislativ — forma consolidată indicată oficial la 08.05.2026; publicată inițial în Monitorul Oficial nr. 853 din 20 decembrie 2010",
   "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/306814",
   "version_kind": "consolidat",
-  "last_checked": "2026-08-15",
-  "version": "Forma consolidată afișată de Portal Legislativ; publicarea inițială este indicată ca Monitorul Oficial nr. 853 din 20 decembrie 2010",
+  "consolidated_as_of": "2026-05-08",
+  "last_checked": "2026-12-28",
+  "version": "Forma consolidată oficială indicată de Portal la 08.05.2026, importată integral din forma printabilă oficială asociată",
   "article_count": 35,
   "annex_count": 0,
-  "import_method": "metadata-only",
-  "rights_note": "Import metadata-only. Portal Legislativ rămâne sursa oficială. Forma consolidată a fost folosită pentru verificarea identității și a citărilor explicite, fără importarea textului integral. Nu este înregistrată o effective_date deoarece actul nu conține o clauză explicită de intrare în vigoare.",
+  "import_method": "Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor și notelor oficiale, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile",
+  "rights_note": "official_text_sha256: 1648f7811252af6a84a8ba5712961f1fe5d13c4ed9788d8a615974c786940701. Text oficial public reprodus integral din forma printabilă consolidată indicată de Portalul Legislativ la 08.05.2026. Auditul detailului și al formei printabile, răspunsurile brute 403, fallback-ul User-Agent, hashurile HTTP și timestampurile sunt documentate în import-log/2026-12-28-lege-255-2010.md. Forma are 35 de articole și 0 anexe; statusul rămâne unknown, iar effective_date este omisă deoarece nu a fost identificată o clauză explicită de intrare în vigoare pentru lege ca întreg. Relațiile existente sunt păstrate.",
   "relationships": [
     {
       "type": "references",
@@ -91,6 +92,7 @@
     "utilitate-publica",
     "infrastructura",
     "cadastru",
-    "lege"
+    "lege",
+    "full-text"
   ]
 }
