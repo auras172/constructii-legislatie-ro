@@ -5943,6 +5943,149 @@
       ],
       "annex_count": 11
     },
+    "hg-932-2007": {
+      "title": "Hotărârea Guvernului nr. 932 din 7 august 2007 pentru aprobarea Metodologiei privind finanțarea de la bugetul de stat a hărților de risc natural pentru cutremure și alunecări de teren",
+      "slug": "hg-932-2007",
+      "file": "legi/hg-932-2007.md",
+      "articles": [
+        {
+          "id": "art-1",
+          "anchor": "#art-1",
+          "url_fragment": "legi/hg-932-2007.md#art-1",
+          "line": 63
+        },
+        {
+          "id": "art-metodologie-1",
+          "anchor": "#art-metodologie-1",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-1",
+          "line": 72
+        },
+        {
+          "id": "art-metodologie-2",
+          "anchor": "#art-metodologie-2",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-2",
+          "line": 74
+        },
+        {
+          "id": "art-metodologie-3",
+          "anchor": "#art-metodologie-3",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-3",
+          "line": 76
+        },
+        {
+          "id": "art-metodologie-4",
+          "anchor": "#art-metodologie-4",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-4",
+          "line": 78
+        },
+        {
+          "id": "art-metodologie-5",
+          "anchor": "#art-metodologie-5",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-5",
+          "line": 80
+        },
+        {
+          "id": "art-metodologie-6",
+          "anchor": "#art-metodologie-6",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-6",
+          "line": 82
+        },
+        {
+          "id": "art-metodologie-7",
+          "anchor": "#art-metodologie-7",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-7",
+          "line": 84
+        },
+        {
+          "id": "art-metodologie-8",
+          "anchor": "#art-metodologie-8",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-8",
+          "line": 86
+        },
+        {
+          "id": "art-metodologie-9",
+          "anchor": "#art-metodologie-9",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-9",
+          "line": 88
+        },
+        {
+          "id": "art-metodologie-10",
+          "anchor": "#art-metodologie-10",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-10",
+          "line": 90
+        },
+        {
+          "id": "art-metodologie-11",
+          "anchor": "#art-metodologie-11",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-11",
+          "line": 92
+        },
+        {
+          "id": "art-metodologie-12",
+          "anchor": "#art-metodologie-12",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-12",
+          "line": 94
+        },
+        {
+          "id": "art-metodologie-13",
+          "anchor": "#art-metodologie-13",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-13",
+          "line": 96
+        },
+        {
+          "id": "art-metodologie-14",
+          "anchor": "#art-metodologie-14",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-14",
+          "line": 98
+        },
+        {
+          "id": "art-metodologie-15",
+          "anchor": "#art-metodologie-15",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-15",
+          "line": 100
+        },
+        {
+          "id": "art-metodologie-16",
+          "anchor": "#art-metodologie-16",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-16",
+          "line": 102
+        },
+        {
+          "id": "art-metodologie-17",
+          "anchor": "#art-metodologie-17",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-17",
+          "line": 104
+        },
+        {
+          "id": "art-metodologie-18",
+          "anchor": "#art-metodologie-18",
+          "url_fragment": "legi/hg-932-2007.md#art-metodologie-18",
+          "line": 106
+        }
+      ],
+      "article_count": 19,
+      "annexes": [
+        {
+          "id": "anexa-metodologie",
+          "anchor": "#anexa-metodologie",
+          "url_fragment": "legi/hg-932-2007.md#anexa-metodologie",
+          "line": 67
+        },
+        {
+          "id": "anexa-metodologie-1",
+          "anchor": "#anexa-metodologie-1",
+          "url_fragment": "legi/hg-932-2007.md#anexa-metodologie-1",
+          "line": 108
+        },
+        {
+          "id": "anexa-metodologie-2",
+          "anchor": "#anexa-metodologie-2",
+          "url_fragment": "legi/hg-932-2007.md#anexa-metodologie-2",
+          "line": 110
+        }
+      ],
+      "annex_count": 3
+    },
     "lege-10-1995": {
       "title": "Legea nr. 10 din 18 ianuarie 1995 privind calitatea în construcții",
       "slug": "lege-10-1995",

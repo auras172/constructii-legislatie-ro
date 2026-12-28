@@ -16,13 +16,14 @@
   "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/84853",
   "official_source": "Portal Legislativ — Hotărârea Guvernului nr. 932/2007; Monitorul Oficial al României, Partea I, nr. 596 din 29 august 2007",
   "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/84853",
-  "version_kind": "original",
-  "last_checked": "2026-08-20",
-  "version": "Forma oficială originală a hotărârii; metodologia aprobată este anexă și nu este modelată ca nod separat",
+  "version_kind": "consolidat",
+  "consolidated_as_of": "2024-01-11",
+  "last_checked": "2026-12-28",
+  "version": "Forma oficială consolidată afișată de Portal la 11.01.2024; metodologia aprobată este inclusă ca anexă în nodul HG și nu este modelată ca nod separat",
   "article_count": 1,
   "annex_count": 1,
-  "import_method": "metadata-only",
-  "rights_note": "Portalul Legislativ confirmă identitatea, emitentul, data emiterii și publicarea în M.Of. nr. 596 din 29 august 2007. Forma printabilă oficială a fost verificată pentru aceeași identitate și structură. Audit final la 2026-08-20T20:11:23Z: detail HTTP 200, text/html; charset=utf-8, 54106 bytes, SHA-256 16bdd410863a077b5133aeaad2ade68a9886a2f4713b36f2b12088edc3b518c8; forma printabilă HTTP 200, text/html; charset=utf-8, 4555 bytes, SHA-256 ef4c9eff3f2aa70556e9c27e1c0d0453efe872550e810df508436c7a32b90a75. Articolul unic aprobă metodologia anexată. Preambulul citează explicit art. 51 alin. (3) din Legea nr. 350/2001; relația este modelată ca references, nu implements, deoarece actul nu modifică sau aplică direct textul legii. Statusul juridic curent nu este declarat explicit și rămâne unknown. Nu a fost identificată o clauză distinctă de intrare în vigoare, astfel că effective_date este omisă. Textul metodologiei anexate nu este importat.",
+  "import_method": "official printable structural HTML → Markdown",
+  "rights_note": "Text integral importat din formele printabile structurale oficiale ale HG nr. 932/2007 și metodologiei anexate, cu scripturile, stilurile, interfața și placeholder-ele de expandare excluse. Blocul OFFICIAL_TEXT are SHA-256 40fc588ef8fc78dbdfb7d61b5a31e15b15ccec0d527de64e5431f1383d09f030. Auditul HTTP din 2026-12-28 și forma Portal curentă confirmă identitatea, emitentul, data emiterii și publicarea în M.Of. nr. 596 din 29 august 2007; forma consolidată afișează istoricul până la 11.01.2024. Articolul unic aprobă metodologia anexată, importată în același nod; metodologia are 18 articole și 2 anexe-formulare. Preambulul citează explicit art. 51 alin. (3) din Legea nr. 350/2001; relația este modelată ca references. Statusul rămâne unknown, iar effective_date este omisă deoarece nu a fost identificată o clauză distinctă de intrare în vigoare.",
   "relationships": [
     {
       "type": "references",
@@ -36,5 +37,5 @@
       "reviewed_at": "2026-08-20"
     }
   ],
-  "tags": ["urbanism", "hărți-de-risc", "risc-seismic", "alunecări-de-teren", "hotarare-guvern"]
+  "tags": ["urbanism", "hărți-de-risc", "risc-seismic", "alunecări-de-teren", "finanțare-construcții", "hotarare-guvern"]
 }

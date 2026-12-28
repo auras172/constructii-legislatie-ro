@@ -427,7 +427,7 @@
       "type": "hotarare",
       "domain": "urbanism",
       "status": "unknown",
-      "import_method": "metadata-only"
+      "import_method": "full-text"
     },
     {
       "id": "lege-10-1995",
