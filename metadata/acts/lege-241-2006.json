@@ -25,11 +25,11 @@
   "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/296132",
   "version_kind": "republicat",
   "consolidated_as_of": "2025-04-10",
-  "last_checked": "2026-08-25",
+  "last_checked": "2026-12-28",
   "version": "Forma republicată și consolidată afișată de Portalul Legislativ; republicări anterioare în M.Of. nr. 85/08.02.2013 și nr. 679/07.09.2015; ultima modificare identificată în note la 10.04.2025",
   "article_count": 64,
   "annex_count": 0,
-  "import_method": "metadata-only",
+  "import_method": "official printable structural HTML → Markdown",
   "relationships": [
     {
       "type": "references",
@@ -54,7 +54,7 @@
       "reviewed_at": "2026-08-25"
     }
   ],
-  "rights_note": "Import metadata-only pentru forma republicată și consolidată oficială. Legea a fost publicată inițial în M.Of. nr. 563/29.06.2006, republicată în M.Of. nr. 85/08.02.2013 și din nou în temeiul Legii nr. 224/2015 în M.Of. nr. 679/07.09.2015. Forma auditată are 64 blocuri de articole și 0 anexe. Art. 46 stabilește direct că legea intră în vigoare la 21.03.2007; effective_date este preluată din această clauză explicită. Statusul rămâne unknown deoarece Portalul nu declară explicit un status juridic curent în forma auditată. Relațiile confirmate sunt numai references către Legea nr. 51/2006 și Legea nr. 107/1996, ambele ținte locale. Actele modificatoare și actele externe rămân documentate ca istoric, fără noduri noi în acest PR.",
+  "rights_note": "Text integral importat din forma printabilă structurală oficială a Portalului Legislativ, extrasă la 2026-12-28; scripturile, stilurile și elementele de interfață au fost excluse. Blocul OFFICIAL_TEXT are SHA-256 708ab58a7d4e29e4288889d1d62147e0a5900ffd0650ff80e925bfa2485d7a79. Legea a fost publicată inițial în M.Of. nr. 563/29.06.2006, republicată în M.Of. nr. 85/08.02.2013 și din nou în temeiul Legii nr. 224/2015 în M.Of. nr. 679/07.09.2015. Forma auditată are 64 blocuri de articole și 0 anexe, iar ultima modificare identificată în notele Portalului este la 10.04.2025 prin OUG nr. 23/2025. Art. 46 stabilește direct că legea intră în vigoare la 21.03.2007; effective_date este preluată din această clauză explicită. Statusul rămâne unknown deoarece Portalul nu declară explicit un status juridic curent în forma auditată. Relațiile confirmate păstrate sunt numai references către Legea nr. 51/2006 și Legea nr. 107/1996, ambele ținte locale. Actele modificatoare și actele externe rămân documentate ca istoric, fără noduri noi în acest PR.",
   "tags": [
     "lege",
     "apa",
@@ -63,6 +63,6 @@
     "utilitati-publice",
     "infrastructura-edilitara",
     "forma-republicata",
-    "metadata-only"
+    "full-text"
   ]
 }
