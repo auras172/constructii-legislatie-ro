@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:23:45.629Z",
+  "generated_at": "2026-12-28T23:42:02.002Z",
   "months": [
     {
       "month": "2026-12",
@@ -16,6 +16,7 @@
         "fix: address HG 907 review findings (#674)"
       ],
       "misc": [
+        "feat(full-text): import Ordinul MDLPA 975/2026",
         "feat(full-text): upgrade HG 932/2007 (#686)",
         "feat(full-text): upgrade Legea 241/2006 (#684)",
         "feat(full-text): upgrade Legea 255/2010 (#683)",

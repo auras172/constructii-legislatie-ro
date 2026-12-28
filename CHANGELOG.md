@@ -18,6 +18,7 @@ All notable changes to constructii-legislatie-ro.
 - fix: address HG 907 review findings (#674)
 
 ### Other
+- feat(full-text): import Ordinul MDLPA 975/2026
 - feat(full-text): upgrade HG 932/2007 (#686)
 - feat(full-text): upgrade Legea 241/2006 (#684)
 - feat(full-text): upgrade Legea 255/2010 (#683)
