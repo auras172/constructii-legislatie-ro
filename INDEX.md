@@ -4,7 +4,7 @@
 **Snapshot:** 300 acte · 75 full-text · 225 metadata-only · 6886 ancore · 334 import logs.
 **Graph:** 300 noduri · 576 relații confirmate · 48 referințe auto-detectate · 0 nerezolvate.
 **Health tehnic:** 100/100 · 0 warnings.
-**Valori status din metadata:** active: 81 · partially_repealed: 2 · repealed: 16 · unknown: 201.
+**Valori status din metadata:** active: 80 · partially_repealed: 2 · repealed: 16 · unknown: 202.
 
 > Health măsoară integritatea tehnică și coerența artefactelor repository-ului. Nu certifică valabilitatea juridică. Valorile de status sunt cele înregistrate în metadata și trebuie verificate față de sursele oficiale; `unknown` înseamnă că metadata nu stabilește statusul.
 
