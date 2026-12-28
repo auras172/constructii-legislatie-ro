@@ -19,12 +19,12 @@
   "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/215292",
   "version_kind": "republicat",
   "consolidated_as_of": "2026-02-25",
-  "last_checked": "2026-08-25",
-  "version": "Forma consolidată indicată de Portal la 25.02.2026; republicarea este publicată în M.Of. nr. 121/05.03.2013.",
+  "last_checked": "2026-12-28",
+  "version": "Forma consolidată oficială la 25.02.2026, importată integral din forma printabilă indicată de Portalul Legislativ; republicarea este publicată în M.Of. nr. 121/05.03.2013.",
   "article_count": 58,
   "annex_count": 0,
-  "import_method": "metadata-only",
-  "rights_note": "Textul legal nu este importat. Art. 54 prevede intrarea în vigoare la un an de la publicarea în Monitorul Oficial, cu excepția art. 42 alin. (7); pornind de la publicarea inițială confirmată în M.Of. nr. 254/21.03.2006, data generală este calculată determinist ca 21.03.2007. Statusul rămâne unknown deoarece Portalul afișează forma republicată și istoricul consolidărilor, fără o etichetă explicită de status juridic curent. Actele modificatoare și Legea nr. 241/2006 menționate în nota de republicare rămân externe/absente și nu sunt importate.",
+  "import_method": "Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor și notelor oficiale, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile",
+  "rights_note": "official_text_sha256: 0185274194405c4d962d162fb4bf16a96572a04c4a24fff3af834657390f4b0a. Text oficial public reprodus integral din forma printabilă consolidată a Portalului Legislativ; blocul oficial din Markdown are 238404 bytes UTF-8. Art. 54 prevede intrarea în vigoare la un an de la publicarea în Monitorul Oficial, cu excepția art. 42 alin. (7); pornind de la publicarea inițială confirmată în M.Of. nr. 254/21.03.2006, data generală este calculată determinist ca 21.03.2007. Statusul rămâne unknown deoarece Portalul afișează forma republicată și istoricul consolidărilor, fără o etichetă explicită de status juridic curent. Actele modificatoare și Legea nr. 241/2006 menționate în nota de republicare rămân externe/absente și nu sunt importate.",
   "relationships": [
     {
       "type": "references",
@@ -38,5 +38,5 @@
       "reviewed_at": "2026-08-25"
     }
   ],
-  "tags": ["lege", "utilități-publice", "infrastructură-tehnico-edilitară", "apă", "canalizare", "salubrizare", "metadata-only"]
+  "tags": ["lege", "utilități-publice", "infrastructură-tehnico-edilitară", "apă", "canalizare", "salubrizare", "full-text"]
 }
