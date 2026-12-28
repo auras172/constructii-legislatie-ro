@@ -1,16 +1,16 @@
 # Repository Health Report
 
-Generated: 2026-12-28T23:02:28.918Z
+Generated: 2026-12-28T23:42:00.760Z
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
-| Total metadata entries | 300 |
-| Full-text acts | 79 |
+| Total metadata entries | 301 |
+| Full-text acts | 80 |
 | Metadata-only acts | 221 |
-| Import log files | 338 |
-| Total relationship links | 562 |
+| Import log files | 339 |
+| Total relationship links | 564 |
 | Unique domains | 12 |
 | Unique issuers | 5 |
 
@@ -262,6 +262,7 @@ Generated: 2026-12-28T23:02:28.918Z
 | ordin-mdlpa-904-2023 | ✗ | ✓ | ✓ | — | 2 | ✓ |
 | ordin-mdlpa-921-2024 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | ordin-mdlpa-952-2025 | ✗ | ✓ | ✓ | — | 1 | ✓ |
+| ordin-mdlpa-975-2026 | ✓ | ✓ | ✓ | ✓ | 2 | ✓ |
 | ordin-mdrap-1369-2014 | ✗ | ✓ | ✓ | — | 6 | ✓ |
 | ordin-mdrap-2264-2018 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | ordin-mdrap-233-2016 | ✗ | ✓ | ✓ | — | 3 | ✓ |
@@ -326,7 +327,7 @@ Generated: 2026-12-28T23:02:28.918Z
 | Value | Count |
 | --- | --- |
 | calitate | 115 |
-| urbanism | 43 |
+| urbanism | 44 |
 | executie | 36 |
 | anre | 21 |
 | iscir | 17 |
@@ -342,7 +343,7 @@ Generated: 2026-12-28T23:02:28.918Z
 
 | Value | Count |
 | --- | --- |
-| minister | 150 |
+| minister | 151 |
 | guvern | 70 |
 | parlament | 51 |
 | autoritate | 20 |
@@ -358,7 +359,7 @@ Generated: 2026-12-28T23:02:28.918Z
 | 2024 | 24 |
 | 2010 | 23 |
 | 2016 | 14 |
-| 2026 | 13 |
+| 2026 | 14 |
 | 2020 | 11 |
 | 2006 | 10 |
 | 2014 | 10 |
@@ -397,7 +398,7 @@ Generated: 2026-12-28T23:02:28.918Z
 | official printable HTML → Markdown | 6 |
 | Portal Legislativ forma printabila (LEGE A) → text extract via curl + Python HTML strip → Markdown cu headings structurale | 4 |
 | Portal Legislativ forme HTML oficiale (hotărâre + regulament separat) → extracție structurală mecanică → Markdown combinat | 3 |
-| official printable structural HTML → Markdown | 2 |
+| official printable structural HTML → Markdown | 3 |
 | Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor și notelor oficiale, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile | 2 |
 | Portal Legislativ forma printabilă (ordin) + anexă tehnică oficială → parser HTML structural → Markdown combinat | 1 |
 | Portal Legislativ forma printabila (HG A) → text extract via curl + Python HTML strip → Markdown cu headings structurale | 1 |

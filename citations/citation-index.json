@@ -97694,6 +97694,140 @@
       ],
       "annex_count": 20
     },
+    "ordin-mdlpa-975-2026": {
+      "title": "Ordinul nr. 975 din 25 august 2026 privind aprobarea modelelor formularelor referitoare la autorizarea construirii",
+      "slug": "ordin-mdlpa-975-2026",
+      "file": "legi/ordin-mdlpa-975-2026.md",
+      "articles": [
+        {
+          "id": "art-1",
+          "anchor": "#art-1",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#art-1",
+          "line": 67
+        },
+        {
+          "id": "art-2",
+          "anchor": "#art-2",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#art-2",
+          "line": 69
+        },
+        {
+          "id": "art-3",
+          "anchor": "#art-3",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#art-3",
+          "line": 71
+        }
+      ],
+      "article_count": 3,
+      "provisions": [
+        {
+          "id": "pct-form-1",
+          "anchor": "#pct-form-1",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-1",
+          "line": 88
+        },
+        {
+          "id": "pct-form-2",
+          "anchor": "#pct-form-2",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-2",
+          "line": 90
+        },
+        {
+          "id": "pct-form-3",
+          "anchor": "#pct-form-3",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-3",
+          "line": 92
+        },
+        {
+          "id": "pct-form-4",
+          "anchor": "#pct-form-4",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-4",
+          "line": 94
+        },
+        {
+          "id": "pct-form-5",
+          "anchor": "#pct-form-5",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-5",
+          "line": 96
+        },
+        {
+          "id": "pct-form-6",
+          "anchor": "#pct-form-6",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-6",
+          "line": 98
+        },
+        {
+          "id": "pct-form-7",
+          "anchor": "#pct-form-7",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-7",
+          "line": 100
+        },
+        {
+          "id": "pct-form-8",
+          "anchor": "#pct-form-8",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-8",
+          "line": 102
+        },
+        {
+          "id": "pct-form-9",
+          "anchor": "#pct-form-9",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-9",
+          "line": 104
+        },
+        {
+          "id": "pct-form-10",
+          "anchor": "#pct-form-10",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-10",
+          "line": 106
+        },
+        {
+          "id": "pct-form-11",
+          "anchor": "#pct-form-11",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-11",
+          "line": 108
+        },
+        {
+          "id": "pct-form-12",
+          "anchor": "#pct-form-12",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-12",
+          "line": 110
+        },
+        {
+          "id": "pct-form-13",
+          "anchor": "#pct-form-13",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#pct-form-13",
+          "line": 112
+        }
+      ],
+      "provision_count": 13,
+      "annexes": [
+        {
+          "id": "anexa-1",
+          "anchor": "#anexa-1",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#anexa-1",
+          "line": 80
+        },
+        {
+          "id": "anexa-2",
+          "anchor": "#anexa-2",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#anexa-2",
+          "line": 82
+        },
+        {
+          "id": "anexa-3",
+          "anchor": "#anexa-3",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#anexa-3",
+          "line": 84
+        },
+        {
+          "id": "anexa-4",
+          "anchor": "#anexa-4",
+          "url_fragment": "legi/ordin-mdlpa-975-2026.md#anexa-4",
+          "line": 86
+        }
+      ],
+      "annex_count": 4
+    },
     "oug-195-2005": {
       "title": "Ordonanța de Urgență nr. 195 din 22 decembrie 2005 privind protecția mediului",
       "slug": "oug-195-2005",
