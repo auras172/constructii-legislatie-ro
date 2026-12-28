@@ -276,7 +276,12 @@
     {
       "slug": "lege-18-1991",
       "baseline_status": "unknown",
-      "review_state": "pending"
+      "review_state": "needs_review",
+      "source_urls": [
+        "https://legislatie.just.ro/Public/DetaliiDocument/258913"
+      ],
+      "checked_at_utc": "2026-12-27T23:53:12Z",
+      "reason": "Portal Legislativ (DetaliiDocument/258913) afiseaza forma consolidata si modificari/completari (ex. Legea nr. 123/2023), dar nu include un indicator explicit \"in vigoare\" si nici o legenda oficiala pentru marcajul (A); statusul ramane unknown pana la o dovada oficiala explicita sau verificarea completa a actelor ulterioare."
     },
     {
       "slug": "lege-184-2001",
