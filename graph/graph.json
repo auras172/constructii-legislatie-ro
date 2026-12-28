@@ -787,7 +787,7 @@
       "type": "lege",
       "domain": "executie",
       "status": "unknown",
-      "import_method": "metadata-only"
+      "import_method": "full-text"
     },
     {
       "id": "lege-55-2024",
