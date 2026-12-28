@@ -1,0 +1,65 @@
+{
+  "title": "Ordinul nr. 975 din 25 august 2026 privind aprobarea modelelor formularelor referitoare la autorizarea construirii",
+  "short_title": "Ordinul MDLPA nr. 975/2026",
+  "canonical_citation": "Ordinul MDLPA nr. 975/2026",
+  "type": "ordin",
+  "number": "975",
+  "year": 2026,
+  "issuer": "Ministerul Dezvoltării, Lucrărilor Publice și Administrației",
+  "issuing_body_kind": "minister",
+  "domain": "urbanism",
+  "topics": [
+    "urbanism",
+    "autorizarea-construirii",
+    "formulare",
+    "codul-urbanismului",
+    "constructii"
+  ],
+  "status": "unknown",
+  "issue_date": "2026-08-25",
+  "publication_date": "2026-08-26",
+  "effective_date": "2026-08-26",
+  "publication_medium": "monitorul-oficial",
+  "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313678",
+  "official_source": "Portal Legislativ — Ordinul MDLPA nr. 975/2026 și anexa oficială cu modelele formularelor; M.Of. nr. 711/26.08.2026 și nr. 711 bis/26.08.2026",
+  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/313678",
+  "version_kind": "original",
+  "last_checked": "2026-12-28",
+  "version": "Forma oficială originală a ordinului și cele patru anexe cu modelele formularelor, publicate în M.Of. nr. 711 și 711 bis din 26.08.2026",
+  "article_count": 3,
+  "annex_count": 4,
+  "import_method": "official printable structural HTML → Markdown",
+  "relationships": [
+    {
+      "type": "references",
+      "target": "lege-169-2026",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 262 și art. 578 alin. (2) din Legea nr. 169/2026.",
+      "source_article": "Preambul",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313678",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-28"
+    },
+    {
+      "type": "references",
+      "target": "hg-477-2020",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 12 alin. (6) din Hotărârea Guvernului nr. 477/2020.",
+      "source_article": "Preambul",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313678",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-28"
+    }
+  ],
+  "rights_note": "Text integral importat din formele printabile structurale oficiale ale Ordinului MDLPA nr. 975/2026 și anexei oficiale cu modelele formularelor; scripturile, stilurile, interfața și placeholder-ele de expandare au fost excluse. Blocul OFFICIAL_TEXT are SHA-256 f2c955d518dadddac807cf65ae8ef9a20e4f628e5a01ba36e32e8a438df192ac. Ordinul are 3 articole și 4 anexe cu formulare și tabele. Data intrării în vigoare de 26.08.2026 este indicată de rezultatul oficial Portal. Statusul rămâne unknown; relațiile sunt numai citările explicite către Legea nr. 169/2026 și HG nr. 477/2020, ținte locale existente. Anexele rămân în nodul canonic și nu primesc noduri separate.",
+  "tags": [
+    "mdlpa",
+    "urbanism",
+    "autorizarea-construirii",
+    "formulare",
+    "codul-urbanismului",
+    "constructii"
+  ]
+}

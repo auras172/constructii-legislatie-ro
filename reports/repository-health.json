@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T23:02:28.918Z",
+  "generated_at": "2026-12-28T23:23:44.393Z",
   "summary": {
-    "total_metadata_entries": 300,
-    "total_full_text_acts": 79,
+    "total_metadata_entries": 301,
+    "total_full_text_acts": 80,
     "total_metadata_only_acts": 221,
-    "total_import_logs": 338,
-    "total_relationship_links": 562,
+    "total_import_logs": 339,
+    "total_relationship_links": 564,
     "total_unique_domains": 12,
     "total_unique_issuers": 5
   },
@@ -2207,6 +2207,15 @@
       "provenance": true
     },
     {
+      "slug": "ordin-mdlpa-975-2026",
+      "full_text": true,
+      "metadata": true,
+      "import_log": true,
+      "official_markers": true,
+      "relationships": 2,
+      "provenance": true
+    },
+    {
       "slug": "ordin-mdrap-1369-2014",
       "full_text": false,
       "metadata": true,
@@ -2713,7 +2722,7 @@
   ],
   "statistics": {
     "domains": {
-      "urbanism": 43,
+      "urbanism": 44,
       "executie": 36,
       "calitate": 115,
       "nzeb": 14,
@@ -2727,7 +2736,7 @@
       "autorizatii": 11
     },
     "issuers": {
-      "minister": 150,
+      "minister": 151,
       "guvern": 70,
       "parlament": 51,
       "other": 9,
@@ -2767,7 +2776,7 @@
       "2023": 38,
       "2024": 24,
       "2025": 25,
-      "2026": 13
+      "2026": 14
     },
     "import_methods": {
       "printable HTML → Markdown": 7,
@@ -2778,7 +2787,7 @@
       "Portal Legislativ forma printabila (HG A) → text extract via curl + Python HTML strip → Markdown cu headings structurale": 1,
       "Portal Legislativ forma printabila → text extract via curl + Python HTML strip (br/p/div → newlines) → Markdown cu headings structurale": 1,
       "Portal Legislativ forma printabilă consolidată → extracție HTML structurală mecanică → Markdown cu headings și ancore stabile": 1,
-      "official printable structural HTML → Markdown": 2,
+      "official printable structural HTML → Markdown": 3,
       "Portal Legislativ forma printabila → text extract via curl → Markdown": 1,
       "structural recursive HTML extraction from official printable form, including Markdown tables": 1,
       "Portal Legislativ forma printabilă consolidată → extracție structurală HTML recursivă a articolelor și anexelor, cu eliminarea elementelor UI ascunse → Markdown cu ancore stabile": 1,

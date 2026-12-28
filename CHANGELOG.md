@@ -18,7 +18,13 @@ All notable changes to constructii-legislatie-ro.
 - fix: address HG 907 review findings (#674)
 
 ### Other
-- feat(full-text): upgrade Legea 100/2016
+- feat(full-text): upgrade HG 932/2007 (#686)
+- feat(full-text): upgrade Legea 241/2006 (#684)
+- feat(full-text): upgrade Legea 255/2010 (#683)
+- feat(full-text): upgrade Legea 51/2006 (#682)
+- audit(status): mark lege-18-1991 as needs_review (keep unknown) (#681)
+- Add read-only review queue for unknown statuses
+- feat(full-text): upgrade Legea 100/2016 (#679)
 - fix(full-text): remove HG 907 display-only ellipses (#675)
 - Merge pull request #672 from auras172/codex/security-dependabot-sharp-brace-expansion-v2
 - fix(deps): remediate sharp and brace-expansion advisories
