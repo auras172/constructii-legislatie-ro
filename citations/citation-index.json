@@ -39061,6 +39061,1021 @@
       ],
       "annex_count": 21
     },
+    "normativ-i5-2022": {
+      "title": "Normativ pentru proiectarea, executarea și exploatarea instalațiilor de ventilare și climatizare, indicativ I5-2022",
+      "slug": "normativ-i5-2022",
+      "file": "legi/normativ-i5-2022.md",
+      "articles": [],
+      "article_count": 0,
+      "provisions": [
+        {
+          "id": "pct-1",
+          "anchor": "#pct-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-1",
+          "line": 372
+        },
+        {
+          "id": "pct-1-1",
+          "anchor": "#pct-1-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-1-1",
+          "line": 374
+        },
+        {
+          "id": "pct-1-2",
+          "anchor": "#pct-1-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-1-2",
+          "line": 431
+        },
+        {
+          "id": "pct-1-3",
+          "anchor": "#pct-1-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-1-3",
+          "line": 434
+        },
+        {
+          "id": "pct-2",
+          "anchor": "#pct-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-2",
+          "line": 436
+        },
+        {
+          "id": "pct-1-3-2",
+          "anchor": "#pct-1-3-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-1-3-2",
+          "line": 460
+        },
+        {
+          "id": "pct-1-4",
+          "anchor": "#pct-1-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-1-4",
+          "line": 513
+        },
+        {
+          "id": "pct-1-5",
+          "anchor": "#pct-1-5",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-1-5",
+          "line": 539
+        },
+        {
+          "id": "pct-1-6",
+          "anchor": "#pct-1-6",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-1-6",
+          "line": 611
+        },
+        {
+          "id": "pct-2-2",
+          "anchor": "#pct-2-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-2-2",
+          "line": 663
+        },
+        {
+          "id": "pct-2-1",
+          "anchor": "#pct-2-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-2-1",
+          "line": 665
+        },
+        {
+          "id": "pct-2-1-1",
+          "anchor": "#pct-2-1-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-2-1-1",
+          "line": 667
+        },
+        {
+          "id": "pct-2-1-2",
+          "anchor": "#pct-2-1-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-2-1-2",
+          "line": 754
+        },
+        {
+          "id": "pct-2-2-2",
+          "anchor": "#pct-2-2-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-2-2-2",
+          "line": 822
+        },
+        {
+          "id": "pct-2-2-1",
+          "anchor": "#pct-2-2-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-2-2-1",
+          "line": 824
+        },
+        {
+          "id": "pct-2-2-2-2",
+          "anchor": "#pct-2-2-2-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-2-2-2-2",
+          "line": 854
+        },
+        {
+          "id": "pct-3",
+          "anchor": "#pct-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3",
+          "line": 868
+        },
+        {
+          "id": "pct-3-1",
+          "anchor": "#pct-3-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-1",
+          "line": 870
+        },
+        {
+          "id": "pct-3-1-1",
+          "anchor": "#pct-3-1-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-1-1",
+          "line": 872
+        },
+        {
+          "id": "pct-3-1-2",
+          "anchor": "#pct-3-1-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-1-2",
+          "line": 980
+        },
+        {
+          "id": "pct-3-2",
+          "anchor": "#pct-3-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2",
+          "line": 1027
+        },
+        {
+          "id": "pct-3-2-1",
+          "anchor": "#pct-3-2-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-1",
+          "line": 1029
+        },
+        {
+          "id": "pct-3-2-2",
+          "anchor": "#pct-3-2-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-2",
+          "line": 1047
+        },
+        {
+          "id": "pct-3-2-3",
+          "anchor": "#pct-3-2-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-3",
+          "line": 1095
+        },
+        {
+          "id": "pct-3-2-3-1-1",
+          "anchor": "#pct-3-2-3-1-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-3-1-1",
+          "line": 1114
+        },
+        {
+          "id": "pct-3-2-3-1-2",
+          "anchor": "#pct-3-2-3-1-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-3-1-2",
+          "line": 1130
+        },
+        {
+          "id": "pct-3-2-4",
+          "anchor": "#pct-3-2-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-4",
+          "line": 1161
+        },
+        {
+          "id": "pct-3-2-4-1",
+          "anchor": "#pct-3-2-4-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-4-1",
+          "line": 1172
+        },
+        {
+          "id": "pct-3-2-4-2",
+          "anchor": "#pct-3-2-4-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-4-2",
+          "line": 1230
+        },
+        {
+          "id": "pct-3-2-4-3",
+          "anchor": "#pct-3-2-4-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-4-3",
+          "line": 1248
+        },
+        {
+          "id": "pct-3-2-5",
+          "anchor": "#pct-3-2-5",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-5",
+          "line": 1272
+        },
+        {
+          "id": "pct-3-2-5-1",
+          "anchor": "#pct-3-2-5-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-5-1",
+          "line": 1275
+        },
+        {
+          "id": "pct-3-2-5-1-1",
+          "anchor": "#pct-3-2-5-1-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-5-1-1",
+          "line": 1277
+        },
+        {
+          "id": "pct-3-2-5-1-2",
+          "anchor": "#pct-3-2-5-1-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-5-1-2",
+          "line": 1285
+        },
+        {
+          "id": "pct-3-2-5-2",
+          "anchor": "#pct-3-2-5-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-2-5-2",
+          "line": 1292
+        },
+        {
+          "id": "pct-4",
+          "anchor": "#pct-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4",
+          "line": 1311
+        },
+        {
+          "id": "pct-4-1",
+          "anchor": "#pct-4-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-1",
+          "line": 1320
+        },
+        {
+          "id": "pct-4-1-1",
+          "anchor": "#pct-4-1-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-1-1",
+          "line": 1327
+        },
+        {
+          "id": "pct-4-1-2",
+          "anchor": "#pct-4-1-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-1-2",
+          "line": 1371
+        },
+        {
+          "id": "pct-4-1-3",
+          "anchor": "#pct-4-1-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-1-3",
+          "line": 1377
+        },
+        {
+          "id": "pct-4-1-3-1",
+          "anchor": "#pct-4-1-3-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-1-3-1",
+          "line": 1384
+        },
+        {
+          "id": "pct-4-1-3-2",
+          "anchor": "#pct-4-1-3-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-1-3-2",
+          "line": 1403
+        },
+        {
+          "id": "pct-4-1-3-3",
+          "anchor": "#pct-4-1-3-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-1-3-3",
+          "line": 1407
+        },
+        {
+          "id": "pct-4-1-3-4",
+          "anchor": "#pct-4-1-3-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-1-3-4",
+          "line": 1419
+        },
+        {
+          "id": "pct-4-2",
+          "anchor": "#pct-4-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-2",
+          "line": 1425
+        },
+        {
+          "id": "pct-4-3",
+          "anchor": "#pct-4-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-3",
+          "line": 1477
+        },
+        {
+          "id": "pct-4-3-1",
+          "anchor": "#pct-4-3-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-3-1",
+          "line": 1482
+        },
+        {
+          "id": "pct-4-3-2",
+          "anchor": "#pct-4-3-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-3-2",
+          "line": 1556
+        },
+        {
+          "id": "pct-4-3-3",
+          "anchor": "#pct-4-3-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-3-3",
+          "line": 1571
+        },
+        {
+          "id": "pct-4-4",
+          "anchor": "#pct-4-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-4",
+          "line": 1632
+        },
+        {
+          "id": "pct-5",
+          "anchor": "#pct-5",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5",
+          "line": 1677
+        },
+        {
+          "id": "pct-5-1",
+          "anchor": "#pct-5-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-1",
+          "line": 1679
+        },
+        {
+          "id": "pct-5-1-1",
+          "anchor": "#pct-5-1-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-1-1",
+          "line": 1681
+        },
+        {
+          "id": "pct-5-1-2",
+          "anchor": "#pct-5-1-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-1-2",
+          "line": 1729
+        },
+        {
+          "id": "pct-5-2",
+          "anchor": "#pct-5-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2",
+          "line": 1788
+        },
+        {
+          "id": "pct-5-2-1",
+          "anchor": "#pct-5-2-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1",
+          "line": 1790
+        },
+        {
+          "id": "pct-5-2-1-1",
+          "anchor": "#pct-5-2-1-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-1",
+          "line": 1799
+        },
+        {
+          "id": "pct-5-2-1-2",
+          "anchor": "#pct-5-2-1-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-2",
+          "line": 1805
+        },
+        {
+          "id": "pct-5-2-1-3",
+          "anchor": "#pct-5-2-1-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-3",
+          "line": 1823
+        },
+        {
+          "id": "pct-5-2-1-4",
+          "anchor": "#pct-5-2-1-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-4",
+          "line": 1827
+        },
+        {
+          "id": "pct-5-2-1-5",
+          "anchor": "#pct-5-2-1-5",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-5",
+          "line": 1837
+        },
+        {
+          "id": "pct-5-2-1-6",
+          "anchor": "#pct-5-2-1-6",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-6",
+          "line": 1864
+        },
+        {
+          "id": "pct-5-2-1-7",
+          "anchor": "#pct-5-2-1-7",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-7",
+          "line": 1870
+        },
+        {
+          "id": "pct-5-2-1-8",
+          "anchor": "#pct-5-2-1-8",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-8",
+          "line": 1901
+        },
+        {
+          "id": "pct-5-2-1-9",
+          "anchor": "#pct-5-2-1-9",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-9",
+          "line": 1946
+        },
+        {
+          "id": "pct-5-2-1-10",
+          "anchor": "#pct-5-2-1-10",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-10",
+          "line": 1956
+        },
+        {
+          "id": "pct-5-2-1-11",
+          "anchor": "#pct-5-2-1-11",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-11",
+          "line": 1960
+        },
+        {
+          "id": "pct-5-2-1-12",
+          "anchor": "#pct-5-2-1-12",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-12",
+          "line": 1968
+        },
+        {
+          "id": "pct-5-2-1-13",
+          "anchor": "#pct-5-2-1-13",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-1-13",
+          "line": 1974
+        },
+        {
+          "id": "pct-5-2-2",
+          "anchor": "#pct-5-2-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-2",
+          "line": 2023
+        },
+        {
+          "id": "pct-5-2-2-1",
+          "anchor": "#pct-5-2-2-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-2-1",
+          "line": 2025
+        },
+        {
+          "id": "pct-5-2-2-2",
+          "anchor": "#pct-5-2-2-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-2-2",
+          "line": 2049
+        },
+        {
+          "id": "pct-5-2-2-3",
+          "anchor": "#pct-5-2-2-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-2-2-3",
+          "line": 2083
+        },
+        {
+          "id": "pct-5-3",
+          "anchor": "#pct-5-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-3",
+          "line": 2137
+        },
+        {
+          "id": "pct-5-4",
+          "anchor": "#pct-5-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-4",
+          "line": 2215
+        },
+        {
+          "id": "pct-5-5",
+          "anchor": "#pct-5-5",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-5",
+          "line": 2338
+        },
+        {
+          "id": "pct-5-5-1",
+          "anchor": "#pct-5-5-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-5-1",
+          "line": 2340
+        },
+        {
+          "id": "pct-5-5-2",
+          "anchor": "#pct-5-5-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-5-2",
+          "line": 2364
+        },
+        {
+          "id": "pct-5-6",
+          "anchor": "#pct-5-6",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-6",
+          "line": 2385
+        },
+        {
+          "id": "pct-5-7",
+          "anchor": "#pct-5-7",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-7",
+          "line": 2423
+        },
+        {
+          "id": "pct-5-7-1",
+          "anchor": "#pct-5-7-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-7-1",
+          "line": 2505
+        },
+        {
+          "id": "pct-5-7-2",
+          "anchor": "#pct-5-7-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-7-2",
+          "line": 2539
+        },
+        {
+          "id": "pct-5-8",
+          "anchor": "#pct-5-8",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-5-8",
+          "line": 2595
+        },
+        {
+          "id": "pct-6",
+          "anchor": "#pct-6",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6",
+          "line": 2610
+        },
+        {
+          "id": "pct-6-1",
+          "anchor": "#pct-6-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-1",
+          "line": 2612
+        },
+        {
+          "id": "pct-6-1-1",
+          "anchor": "#pct-6-1-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-1-1",
+          "line": 2614
+        },
+        {
+          "id": "pct-6-1-2",
+          "anchor": "#pct-6-1-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-1-2",
+          "line": 2680
+        },
+        {
+          "id": "pct-1-7",
+          "anchor": "#pct-1-7",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-1-7",
+          "line": 2685
+        },
+        {
+          "id": "pct-2-3",
+          "anchor": "#pct-2-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-2-3",
+          "line": 2687
+        },
+        {
+          "id": "pct-3-3",
+          "anchor": "#pct-3-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-3",
+          "line": 2689
+        },
+        {
+          "id": "pct-4-5",
+          "anchor": "#pct-4-5",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-4-5",
+          "line": 2691
+        },
+        {
+          "id": "pct-1-8",
+          "anchor": "#pct-1-8",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-1-8",
+          "line": 2696
+        },
+        {
+          "id": "pct-2-4",
+          "anchor": "#pct-2-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-2-4",
+          "line": 2698
+        },
+        {
+          "id": "pct-3-4",
+          "anchor": "#pct-3-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-3-4",
+          "line": 2700
+        },
+        {
+          "id": "pct-6-1-3",
+          "anchor": "#pct-6-1-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-1-3",
+          "line": 2710
+        },
+        {
+          "id": "pct-6-2",
+          "anchor": "#pct-6-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-2",
+          "line": 2751
+        },
+        {
+          "id": "pct-6-3",
+          "anchor": "#pct-6-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-3",
+          "line": 2795
+        },
+        {
+          "id": "pct-6-4",
+          "anchor": "#pct-6-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-4",
+          "line": 2839
+        },
+        {
+          "id": "pct-6-5",
+          "anchor": "#pct-6-5",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-5",
+          "line": 2861
+        },
+        {
+          "id": "pct-6-5-1",
+          "anchor": "#pct-6-5-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-5-1",
+          "line": 2864
+        },
+        {
+          "id": "pct-6-5-2",
+          "anchor": "#pct-6-5-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-5-2",
+          "line": 2870
+        },
+        {
+          "id": "pct-6-5-3",
+          "anchor": "#pct-6-5-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-5-3",
+          "line": 2876
+        },
+        {
+          "id": "pct-6-6",
+          "anchor": "#pct-6-6",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-6",
+          "line": 2883
+        },
+        {
+          "id": "pct-6-7",
+          "anchor": "#pct-6-7",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-7",
+          "line": 2955
+        },
+        {
+          "id": "pct-6-8",
+          "anchor": "#pct-6-8",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-8",
+          "line": 3013
+        },
+        {
+          "id": "pct-6-8-1",
+          "anchor": "#pct-6-8-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-8-1",
+          "line": 3032
+        },
+        {
+          "id": "pct-6-8-1-1",
+          "anchor": "#pct-6-8-1-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-8-1-1",
+          "line": 3039
+        },
+        {
+          "id": "pct-6-8-1-2",
+          "anchor": "#pct-6-8-1-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-8-1-2",
+          "line": 3064
+        },
+        {
+          "id": "pct-6-8-2",
+          "anchor": "#pct-6-8-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-8-2",
+          "line": 3069
+        },
+        {
+          "id": "pct-6-8-2-1",
+          "anchor": "#pct-6-8-2-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-8-2-1",
+          "line": 3082
+        },
+        {
+          "id": "pct-6-8-2-2",
+          "anchor": "#pct-6-8-2-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-8-2-2",
+          "line": 3118
+        },
+        {
+          "id": "pct-6-9",
+          "anchor": "#pct-6-9",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-9",
+          "line": 3150
+        },
+        {
+          "id": "pct-6-10",
+          "anchor": "#pct-6-10",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-10",
+          "line": 3162
+        },
+        {
+          "id": "pct-6-11",
+          "anchor": "#pct-6-11",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-11",
+          "line": 3168
+        },
+        {
+          "id": "pct-6-12",
+          "anchor": "#pct-6-12",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-12",
+          "line": 3174
+        },
+        {
+          "id": "pct-6-13",
+          "anchor": "#pct-6-13",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-6-13",
+          "line": 3198
+        },
+        {
+          "id": "pct-7",
+          "anchor": "#pct-7",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-7",
+          "line": 3205
+        },
+        {
+          "id": "pct-7-1",
+          "anchor": "#pct-7-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-7-1",
+          "line": 3209
+        },
+        {
+          "id": "pct-7-2",
+          "anchor": "#pct-7-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-7-2",
+          "line": 3249
+        },
+        {
+          "id": "pct-8",
+          "anchor": "#pct-8",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-8",
+          "line": 3280
+        },
+        {
+          "id": "pct-8-1",
+          "anchor": "#pct-8-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-8-1",
+          "line": 3282
+        },
+        {
+          "id": "pct-8-2",
+          "anchor": "#pct-8-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-8-2",
+          "line": 3298
+        },
+        {
+          "id": "pct-8-3",
+          "anchor": "#pct-8-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-8-3",
+          "line": 3308
+        },
+        {
+          "id": "pct-8-4",
+          "anchor": "#pct-8-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-8-4",
+          "line": 3321
+        },
+        {
+          "id": "pct-8-5",
+          "anchor": "#pct-8-5",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-8-5",
+          "line": 3329
+        },
+        {
+          "id": "pct-8-6",
+          "anchor": "#pct-8-6",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-8-6",
+          "line": 3346
+        },
+        {
+          "id": "pct-8-7",
+          "anchor": "#pct-8-7",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-8-7",
+          "line": 3354
+        },
+        {
+          "id": "pct-8-8",
+          "anchor": "#pct-8-8",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-8-8",
+          "line": 3396
+        },
+        {
+          "id": "pct-9",
+          "anchor": "#pct-9",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9",
+          "line": 3430
+        },
+        {
+          "id": "pct-9-1",
+          "anchor": "#pct-9-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-1",
+          "line": 3432
+        },
+        {
+          "id": "pct-9-2",
+          "anchor": "#pct-9-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-2",
+          "line": 3449
+        },
+        {
+          "id": "pct-9-3",
+          "anchor": "#pct-9-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-3",
+          "line": 3464
+        },
+        {
+          "id": "pct-9-4",
+          "anchor": "#pct-9-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-4",
+          "line": 3555
+        },
+        {
+          "id": "pct-9-5",
+          "anchor": "#pct-9-5",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-5",
+          "line": 3584
+        },
+        {
+          "id": "pct-9-6",
+          "anchor": "#pct-9-6",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-6",
+          "line": 3601
+        },
+        {
+          "id": "pct-9-7",
+          "anchor": "#pct-9-7",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-7",
+          "line": 3618
+        },
+        {
+          "id": "pct-9-8",
+          "anchor": "#pct-9-8",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-8",
+          "line": 3637
+        },
+        {
+          "id": "pct-9-9",
+          "anchor": "#pct-9-9",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-9",
+          "line": 3650
+        },
+        {
+          "id": "pct-9-10",
+          "anchor": "#pct-9-10",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-10",
+          "line": 3667
+        },
+        {
+          "id": "pct-9-11",
+          "anchor": "#pct-9-11",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-11",
+          "line": 3684
+        },
+        {
+          "id": "pct-9-12",
+          "anchor": "#pct-9-12",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-12",
+          "line": 3709
+        },
+        {
+          "id": "pct-9-13",
+          "anchor": "#pct-9-13",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-13",
+          "line": 3743
+        },
+        {
+          "id": "pct-9-14",
+          "anchor": "#pct-9-14",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-14",
+          "line": 3786
+        },
+        {
+          "id": "pct-9-15",
+          "anchor": "#pct-9-15",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-9-15",
+          "line": 3888
+        },
+        {
+          "id": "pct-10",
+          "anchor": "#pct-10",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-10",
+          "line": 3946
+        },
+        {
+          "id": "pct-10-1",
+          "anchor": "#pct-10-1",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-10-1",
+          "line": 3948
+        },
+        {
+          "id": "pct-10-2",
+          "anchor": "#pct-10-2",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-10-2",
+          "line": 3964
+        },
+        {
+          "id": "pct-10-3",
+          "anchor": "#pct-10-3",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-10-3",
+          "line": 3995
+        },
+        {
+          "id": "pct-10-4",
+          "anchor": "#pct-10-4",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-10-4",
+          "line": 4115
+        },
+        {
+          "id": "pct-10-5",
+          "anchor": "#pct-10-5",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-10-5",
+          "line": 4149
+        },
+        {
+          "id": "pct-10-6",
+          "anchor": "#pct-10-6",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-10-6",
+          "line": 4248
+        },
+        {
+          "id": "pct-11",
+          "anchor": "#pct-11",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-11",
+          "line": 4460
+        },
+        {
+          "id": "pct-12",
+          "anchor": "#pct-12",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-12",
+          "line": 4512
+        },
+        {
+          "id": "pct-13",
+          "anchor": "#pct-13",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-13",
+          "line": 4564
+        },
+        {
+          "id": "pct-14",
+          "anchor": "#pct-14",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-14",
+          "line": 4588
+        },
+        {
+          "id": "pct-15",
+          "anchor": "#pct-15",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-15",
+          "line": 4608
+        },
+        {
+          "id": "pct-16",
+          "anchor": "#pct-16",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-16",
+          "line": 4633
+        },
+        {
+          "id": "pct-17",
+          "anchor": "#pct-17",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-17",
+          "line": 4665
+        },
+        {
+          "id": "pct-18",
+          "anchor": "#pct-18",
+          "url_fragment": "legi/normativ-i5-2022.md#pct-18",
+          "line": 4708
+        }
+      ],
+      "provision_count": 159,
+      "annexes": [
+        {
+          "id": "anexa-1",
+          "anchor": "#anexa-1",
+          "url_fragment": "legi/normativ-i5-2022.md#anexa-1",
+          "line": 4462
+        },
+        {
+          "id": "anexa-2",
+          "anchor": "#anexa-2",
+          "url_fragment": "legi/normativ-i5-2022.md#anexa-2",
+          "line": 4514
+        },
+        {
+          "id": "anexa-3",
+          "anchor": "#anexa-3",
+          "url_fragment": "legi/normativ-i5-2022.md#anexa-3",
+          "line": 4566
+        },
+        {
+          "id": "anexa-4",
+          "anchor": "#anexa-4",
+          "url_fragment": "legi/normativ-i5-2022.md#anexa-4",
+          "line": 4590
+        },
+        {
+          "id": "anexa-5",
+          "anchor": "#anexa-5",
+          "url_fragment": "legi/normativ-i5-2022.md#anexa-5",
+          "line": 4610
+        },
+        {
+          "id": "anexa-6",
+          "anchor": "#anexa-6",
+          "url_fragment": "legi/normativ-i5-2022.md#anexa-6",
+          "line": 4635
+        },
+        {
+          "id": "anexa-7",
+          "anchor": "#anexa-7",
+          "url_fragment": "legi/normativ-i5-2022.md#anexa-7",
+          "line": 4667
+        },
+        {
+          "id": "anexa-8",
+          "anchor": "#anexa-8",
+          "url_fragment": "legi/normativ-i5-2022.md#anexa-8",
+          "line": 4710
+        }
+      ],
+      "annex_count": 8
+    },
     "normativ-i7-2011": {
       "title": "Normativ pentru proiectarea, execuția și exploatarea instalațiilor electrice aferente clădirilor, Indicativ I 7-2011",
       "slug": "normativ-i7-2011",
