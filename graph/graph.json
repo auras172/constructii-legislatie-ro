@@ -4576,6 +4576,25 @@
       "evidence": "metadata/acts/normativ-i5-2022.json"
     },
     {
+      "source": "normativ-i5-2022",
+      "target": "lege-372-2005",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Secțiunea 1.1 alin. (6) citează explicit Legea nr. 372/2005 privind performanța energetică a clădirilor.",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-29",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/264763"
+    },
+    {
+      "source": "normativ-i5-2022",
+      "target": "lege-372-2005",
+      "relationship": "related",
+      "review_status": "confirmed",
+      "evidence": "metadata/acts/normativ-i5-2022.json"
+    },
+    {
       "source": "normativ-i7-2011",
       "target": "hg-300-2006",
       "relationship": "references",
@@ -9253,7 +9272,7 @@
   ],
   "stats": {
     "total_nodes": 302,
-    "confirmed_edges": 580,
+    "confirmed_edges": 582,
     "auto_detected_edges": 48,
     "unresolved_skipped": 0
   }

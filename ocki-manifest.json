@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2026-12-29T00:21:50.862Z",
+  "generated_at": "2026-12-29T00:34:51.928Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -45,7 +45,7 @@
     ]
   },
   "relationships": {
-    "confirmed_relationships": 580,
+    "confirmed_relationships": 582,
     "auto_detected_references": 314,
     "resolved_cross_references": 81
   },

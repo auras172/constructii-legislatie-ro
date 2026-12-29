@@ -1,6 +1,6 @@
 # Repository Health Report
 
-Generated: 2026-12-29T00:21:50.707Z
+Generated: 2026-12-29T00:34:50.181Z
 
 ## Summary
 
@@ -10,7 +10,7 @@ Generated: 2026-12-29T00:21:50.707Z
 | Full-text acts | 81 |
 | Metadata-only acts | 221 |
 | Import log files | 340 |
-| Total relationship links | 565 |
+| Total relationship links | 566 |
 | Unique domains | 12 |
 | Unique issuers | 5 |
 
@@ -130,7 +130,7 @@ Generated: 2026-12-29T00:21:50.707Z
 | normativ-cr2-1-1-1-2022 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | normativ-cr6-2013 | ✗ | ✓ | ✓ | — | 2 | ✓ |
 | normativ-ge027-2023 | ✗ | ✓ | ✓ | — | 1 | ✓ |
-| normativ-i5-2022 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
+| normativ-i5-2022 | ✓ | ✓ | ✓ | ✓ | 2 | ✓ |
 | normativ-i7-2011 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
 | normativ-i9-2022 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
 | normativ-nc001-1999 | ✗ | ✓ | ✓ | — | 1 | ✓ |

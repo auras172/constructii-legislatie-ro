@@ -24,6 +24,7 @@ tags:
   - i5
 related_acts:
   - lege-10-1995
+  - lege-372-2005
 import_method: full-text
 ---
 

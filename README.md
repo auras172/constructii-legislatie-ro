@@ -18,7 +18,7 @@ See [INDEX.md](./INDEX.md) for the current corpus snapshot and navigation to the
 | [302](./INDEX.md) | 81 | 221 | [100/100](./reports/repository-health.md) | [MIT](./ocki-manifest.json) | [v1](./ocki-manifest.json) |
 
 > Metadata records 203 acts as `unknown`. Health measures repository integrity and artifact consistency; it does not certify legal validity.
-> Graph: 302 nodes, 580 confirmed relationships, 48 auto-detected references, 0 unresolved.
+> Graph: 302 nodes, 582 confirmed relationships, 48 auto-detected references, 0 unresolved.
 <!-- CORPUS_SNAPSHOT_END -->
 
 ## Why this project

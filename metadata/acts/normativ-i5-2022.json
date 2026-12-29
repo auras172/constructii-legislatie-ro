@@ -30,7 +30,8 @@
   "import_method": "full-text",
   "rights_note": "Text oficial public reprodus mecanic din forma printabilă Portal Legislativ (ID 264763) pentru referință; sursa oficială rămâne autoritară. Intrarea în vigoare (2023-03-10, la 30 de zile de la publicarea din 2023-02-08) și statusul activ sunt confirmate de lista oficială MDLPA, domeniul XIV, poziția XIV-40.",
   "related_acts": [
-    "lege-10-1995"
+    "lege-10-1995",
+    "lege-372-2005"
   ],
   "relationships": [
     {
@@ -39,6 +40,16 @@
       "confidence": "confirmed",
       "evidence_type": "explicit_text",
       "evidence": "Normativul I 5-2022 citează explicit Legea nr. 10/1995 privind calitatea în construcții în textul oficial.",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/264763",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-29"
+    },
+    {
+      "type": "references",
+      "target": "lege-372-2005",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Secțiunea 1.1 alin. (6) citează explicit Legea nr. 372/2005 privind performanța energetică a clădirilor.",
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/264763",
       "reviewed_by": "codex",
       "reviewed_at": "2026-12-29"
