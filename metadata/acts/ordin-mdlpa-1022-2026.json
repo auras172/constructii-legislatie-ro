@@ -1,0 +1,62 @@
+{
+  "title": "Ordinul nr. 1.022 din 28 august 2026 privind aprobarea Procedurii de elaborare, modificare/actualizare și aprobare a documentațiilor de amenajare a teritoriului și a documentațiilor de urbanism, a formularelor utilizate, precum și a listei avizelor necesare",
+  "short_title": "Ordinul MDLPA nr. 1.022/2026",
+  "canonical_citation": "Ordinul MDLPA nr. 1.022/2026",
+  "type": "ordin",
+  "number": "1022",
+  "year": 2026,
+  "issuer": "Ministerul Dezvoltării, Lucrărilor Publice și Administrației",
+  "issuing_body_kind": "minister",
+  "domain": "urbanism",
+  "topics": [
+    "amenajarea-teritoriului",
+    "documentatii-de-urbanism",
+    "formulare",
+    "avize",
+    "codul-urbanismului"
+  ],
+  "status": "unknown",
+  "issue_date": "2026-08-28",
+  "publication_date": "2026-08-28",
+  "publication_medium": "monitorul-oficial",
+  "source_url": "https://monitoruloficial.ro/Monitorul-Oficial--PI--724--2026.html",
+  "official_source": "Monitorul Oficial al României, Partea I, nr. 724 și nr. 724 bis din 28 august 2026",
+  "version_kind": "original",
+  "last_checked": "2026-12-29",
+  "version": "Forma originală publicată în M.Of. nr. 724; anexele nr. 1-8 sunt publicate în nr. 724 bis din aceeași dată.",
+  "annex_count": 8,
+  "import_method": "metadata-only",
+  "rights_note": "Import metadata-only: textul ordinului și anexele nu sunt reproduse. M.Of. nr. 724 confirmă emitentul, numărul, data, titlul și publicarea; sumarul nr. 724 bis confirmă anexele nr. 1-8. Statusul rămâne unknown, iar effective_date este omisă deoarece nu a fost stabilită dintr-o clauză explicită verificată. Preambulul reprodus în nr. 724 bis citează art. 31 alin. (3), art. 55 alin. (2), art. 87 alin. (4) și art. 578 alin. (2) din Legea nr. 169/2026, precum și art. 12 alin. (6) din HG nr. 477/2020.",
+  "relationships": [
+    {
+      "type": "references",
+      "target": "lege-169-2026",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul reproduce temeiul legal și citează art. 31 alin. (3), art. 55 alin. (2), art. 87 alin. (4) și art. 578 alin. (2) din Legea nr. 169/2026.",
+      "source_article": "Preambul",
+      "source_url": "https://monitoruloficial.ro/Monitorul-Oficial--PI--724Bis--2026.html",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-29"
+    },
+    {
+      "type": "references",
+      "target": "hg-477-2020",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 12 alin. (6) din HG nr. 477/2020 privind organizarea și funcționarea ministerului emitent.",
+      "source_article": "Preambul",
+      "source_url": "https://monitoruloficial.ro/Monitorul-Oficial--PI--724Bis--2026.html",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-29"
+    }
+  ],
+  "tags": [
+    "mdlpa",
+    "urbanism",
+    "amenajarea-teritoriului",
+    "documentatii-de-urbanism",
+    "formulare",
+    "avize"
+  ]
+}
