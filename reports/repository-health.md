@@ -1,16 +1,16 @@
 # Repository Health Report
 
-Generated: 2026-12-28T23:42:00.760Z
+Generated: 2026-12-29T18:00:24.070Z
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
-| Total metadata entries | 301 |
-| Full-text acts | 80 |
+| Total metadata entries | 302 |
+| Full-text acts | 81 |
 | Metadata-only acts | 221 |
-| Import log files | 339 |
-| Total relationship links | 564 |
+| Import log files | 340 |
+| Total relationship links | 566 |
 | Unique domains | 12 |
 | Unique issuers | 5 |
 
@@ -130,6 +130,7 @@ Generated: 2026-12-28T23:42:00.760Z
 | normativ-cr2-1-1-1-2022 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | normativ-cr6-2013 | ✗ | ✓ | ✓ | — | 2 | ✓ |
 | normativ-ge027-2023 | ✗ | ✓ | ✓ | — | 1 | ✓ |
+| normativ-i5-2022 | ✓ | ✓ | ✓ | ✓ | 2 | ✓ |
 | normativ-i7-2011 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
 | normativ-i9-2022 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
 | normativ-nc001-1999 | ✗ | ✓ | ✓ | — | 1 | ✓ |
@@ -326,7 +327,7 @@ Generated: 2026-12-28T23:42:00.760Z
 
 | Value | Count |
 | --- | --- |
-| calitate | 115 |
+| calitate | 116 |
 | urbanism | 44 |
 | executie | 36 |
 | anre | 21 |
@@ -343,7 +344,7 @@ Generated: 2026-12-28T23:42:00.760Z
 
 | Value | Count |
 | --- | --- |
-| minister | 151 |
+| minister | 152 |
 | guvern | 70 |
 | parlament | 51 |
 | autoritate | 20 |
@@ -353,7 +354,7 @@ Generated: 2026-12-28T23:42:00.760Z
 
 | Value | Count |
 | --- | --- |
-| 2023 | 38 |
+| 2023 | 39 |
 | 2025 | 25 |
 | 2022 | 24 |
 | 2024 | 24 |
@@ -393,7 +394,7 @@ Generated: 2026-12-28T23:42:00.760Z
 | Value | Count |
 | --- | --- |
 | metadata-only | 221 |
-| full-text | 36 |
+| full-text | 37 |
 | printable HTML → Markdown | 7 |
 | official printable HTML → Markdown | 6 |
 | Portal Legislativ forma printabila (LEGE A) → text extract via curl + Python HTML strip → Markdown cu headings structurale | 4 |

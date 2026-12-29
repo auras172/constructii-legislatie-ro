@@ -1,0 +1,67 @@
+{
+  "title": "Normativ pentru proiectarea, executarea și exploatarea instalațiilor de ventilare și climatizare, indicativ I5-2022",
+  "short_title": "Normativ I 5-2022",
+  "canonical_citation": "I 5-2022",
+  "type": "normativ",
+  "number": "173",
+  "year": "2023",
+  "issuer": "Ministerul Dezvoltării, Lucrărilor Publice și Administrației",
+  "issuing_body_kind": "minister",
+  "domain": "calitate",
+  "topics": [
+    "instalatii-ventilare",
+    "climatizare",
+    "calitatea-aerului",
+    "cladiri"
+  ],
+  "status": "active",
+  "issue_date": "2023-02-01",
+  "publication_date": "2023-02-08",
+  "effective_date": "2023-03-10",
+  "publication_medium": "monitorul-oficial",
+  "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/264763",
+  "official_source": "Portal Legislativ — legislatie.just.ro (ID 264763); Monitorul Oficial nr. 108 bis din 8 februarie 2023; MDLPA — Domeniul XIV, poziția XIV-40",
+  "official_detail_url": "https://legislatie.just.ro/Public/FormaPrintabila/00000G3R0C710RR3PBG2NZMOCAO8QNZD",
+  "version_kind": "original",
+  "last_checked": "2026-12-29",
+  "version": "Forma publicată în Monitorul Oficial nr. 108 bis din 8 februarie 2023 (aprobată prin Ordinul MDLPA nr. 173/01.02.2023); Portalul nu arată forme ulterioare",
+  "article_count": 157,
+  "annex_count": 8,
+  "import_method": "full-text",
+  "rights_note": "Text oficial public reprodus mecanic din forma printabilă Portal Legislativ (ID 264763) pentru referință; sursa oficială rămâne autoritară. Intrarea în vigoare (2023-03-10, la 30 de zile de la publicarea din 2023-02-08) și statusul activ sunt confirmate de lista oficială MDLPA, domeniul XIV, poziția XIV-40.",
+  "related_acts": [
+    "lege-10-1995",
+    "lege-372-2005"
+  ],
+  "relationships": [
+    {
+      "type": "references",
+      "target": "lege-10-1995",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Normativul I 5-2022 citează explicit Legea nr. 10/1995 privind calitatea în construcții în textul oficial.",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/264763",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-29"
+    },
+    {
+      "type": "references",
+      "target": "lege-372-2005",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Secțiunea 1.1 alin. (6) citează explicit Legea nr. 372/2005 privind performanța energetică a clădirilor.",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/264763",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-29"
+    }
+  ],
+  "tags": [
+    "ventilare",
+    "climatizare",
+    "instalatii",
+    "cladiri",
+    "normativ-tehnic",
+    "mdlpa",
+    "i5"
+  ]
+}
