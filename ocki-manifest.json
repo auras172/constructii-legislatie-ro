@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2026-12-29T00:34:51.928Z",
+  "generated_at": "2026-12-29T17:55:26.895Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -1532,7 +1532,7 @@
       "domain": "calitate",
       "status": "active",
       "import_method": "full-text",
-      "article_count": 159,
+      "article_count": 157,
       "anchor_count": 0,
       "file": "legi/normativ-i5-2022.md",
       "metadata_file": "metadata/acts/normativ-i5-2022.json"

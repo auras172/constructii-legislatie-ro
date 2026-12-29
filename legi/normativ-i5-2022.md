@@ -432,9 +432,9 @@ Cuprins:
 ### 1.2. {#pct-1-2} Structura reglementării tehnice
 (1) Structura reglementării tehnice I5 este următoarea:
 
-## 1. {#pct-1-3} Generalități - Obiect, domeniu de aplicare, structură generală ...
+**1. Generalități - Obiect, domeniu de aplicare, structură generală ...**
 
-## 2. {#pct-2} Cerințe fundamentale - Capitolele 2-10
+**2. Cerințe fundamentale - Capitolele 2-10**
 
  Anexe:
 
@@ -458,7 +458,7 @@ Anexa 8 . Viteze uzuale ale vitezei aerului în conducte
 
  ...
 
-### 1.3. {#pct-1-3-2} Definiții
+### 1.3. {#pct-1-3} Definiții
 (1) Definițiile specifice ale termenilor utilizați în această reglementare tehnică sunt:
 
  Calitatea aerului interior - caracteristica acestuia de a avea un conținut de poluanți care nu depășește concentrațiile sau dozele admise (asimilate de persoane în perioada de ocupare), asigurând astfel igiena și sănătatea persoanelor. Calitatea aerului interior este dependentă de mai multe variabile și poate fi ușor alterată prin apariția unor compuși noi, nocivi, precum și prin modificarea compoziției chimice normale sau a proprietăților sale fizice, fenomen cunoscut sub denumirea de viciere.
@@ -661,7 +661,7 @@ Acronime:
  ...
  ...
 
-## 2. {#pct-2-2} Ventilarea clădirilor
+## 2. {#pct-2} Ventilarea clădirilor
 
 ### 2.1. {#pct-2-1} Cerințe pentru realizarea ventilării
 
@@ -820,7 +820,7 @@ Acronime:
  ...
  ...
 
-### 2.2. {#pct-2-2-2} Sisteme de ventilare
+### 2.2. {#pct-2-2} Sisteme de ventilare
 
 #### 2.2.1. {#pct-2-2-1} Tipuri de sisteme de ventilare
 (1) Sistemele de ventilare au rolul de a introduce/extrage aerul în/din încăperi, asigurând în acest fel calitatea necesară a aerului interior și evacuarea căldurii în exces.
@@ -852,7 +852,7 @@ Acronime:
  Figura 2.2.1.1 Clasificarea instalațiilor de ventilare
  ...
 
-#### 2.2.2. {#pct-2-2-2-2} Criterii generale de alegere a sistemelor de ventilare
+#### 2.2.2. {#pct-2-2-2} Criterii generale de alegere a sistemelor de ventilare
 (1) Alegerea sistemului de ventilare depinde de destinația clădirii, de activitatea din interior, de climatul exterior, de categoria de clădire din punct de vedere al poluării interioare, de categoria de ambianță stabilită prin tema de proiectare. În toate situațiile, alegerea sistemului trebuie făcută astfel încât să se obțină condițiile cerute de confort termic și de calitate a aerului, cu un consum minim de energie.
 
 (2) Sistemele de ventilare cu două circuite (dublu flux) trebuie să fie prevăzute cu echipamente de recuperare a căldurii.
@@ -934,34 +934,34 @@ Acronime:
 | --- | --- | --- | --- |
 | minimă pentru încălzire Îmbrăcăminte 1,0 clo | maximă pentru răcire Îmbrăcăminte 0,5 clo | | |
 | Clădiri de locuit (camere de zi, dormitoare) activitate sedentară - 1,2 met | I | 21,0 | 25,5 |
-| II | 20,0 | 26,0 | |
-| III | 18,0 | 27,0 | |
-| IV | - | - | |
+| | II | 20,0 | 26,0 |
+| | III | 18,0 | 27,0 |
+| | IV | - | - |
 | Clădiri de locuit (alte încăperi) stând în picioare, mers - 1,5 met | I | 18,0 | - |
-| II | 16,0 | - | |
-| III | 14,0 | - | |
-| IV | - | - | |
+| | II | 16,0 | - |
+| | III | 14,0 | - |
+| | IV | - | - |
 | Birouri individuale sau open space, săli de reuniune, auditorii, cofetării, cafenele, restaurante, săli de clasă activitate sedentară - 1,2 met | I | 21,0 | 25,5 |
-| II | 20,0 | 26,0 | |
-| III | 19,0 | 27,0 | |
-| IV | - | - | |
+| | II | 20,0 | 26,0 |
+| | III | 19,0 | 27,0 |
+| | IV | - | - |
 | Creșe, grădinițe stând în picioare, mers - 1,4 met | I | 19,0 | 24,5 |
-| II | 17,5 | 25,5 | |
-| III | 16,5 | 26,0 | |
-| IV | - | - | |
+| | II | 17,5 | 25,5 |
+| | III | 16,5 | 26,0 |
+| | IV | - | - |
 | Magazine mari stând în picioare, mers - 1,6 met | I | 17,5 | 24,0 |
-| II | 16,0 | 25,0 | |
-| III | 15,0 | 26,0 | |
-| IV | - | - | |
+| | II | 16,0 | 25,0 |
+| | III | 15,0 | 26,0 |
+| | IV | - | - |
 
  Tabelul 3.1.1.4. Valori de umiditate recomandate pentru clădiri cu controlul umidității
 
 | Tipul clădirilor/încăperilor | Categoria de ambianță | umiditate de calcul pentru dezumidificare [%] | umiditate de calcul pentru umidificare [%] |
 | --- | --- | --- | --- |
 | Spații în care umiditatea este legată de prezența umană | I | 50 | 30 |
-| II | 60 | 25 | |
-| III | 70 | 25 | |
-| IV | > 70 | 20 | |
+| | II | 60 | 25 |
+| | III | 70 | 25 |
+| | IV | > 70 | 20 |
 | Spațiile cu destinații speciale (muzee, biserici, laboratoare) pot necesita alte limite | | | |
 
  Tabelul 3.1.1.5. Viteze medii recomandate pentru mișcarea aerului din încăperi
@@ -4613,9 +4613,8 @@ pentru ziua tip a lunii iulie, la latitudinea nordică de 45°
 Degajarea de căldură a unei persoane (pentru o temperatură a aerului din
 încăperi de 24°C și pentru o suprafață medie a corpului uman de 1,8 mp
 
-| Activitate | căldură totală | căldură sensibilă [W/persoană] | |
+| Activitate | Metabolism [met]* | Căldură totală [W/persoană] | Căldură sensibilă [W/persoană] |
 | --- | --- | --- | --- |
-| [met]* | [W/persoană] | | |
 | Repaos | 0,8 | 80 | 55 |
 | Așezat, relaxat | 1,0 | 100 | 70 |
 | Activitate sedentară (birou, școală, laborator) | 1,2 | 125 | 75 |
