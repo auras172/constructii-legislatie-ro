@@ -19,6 +19,8 @@ All notable changes to constructii-legislatie-ro.
 - fix: address HG 907 review findings (#674)
 
 ### Other
+- fix(full-text): align I5 temperature subheaders
+- fix(full-text): correct I5 anchors and tables
 - feat(full-text): import Normativ I 5-2022 from official Portal Legislativ
 - feat(full-text): import Ordinul MDLPA 975/2026 (#687)
 - feat(full-text): upgrade HG 932/2007 (#686)
