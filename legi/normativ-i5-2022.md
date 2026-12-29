@@ -932,7 +932,7 @@ Acronime:
 
 | Tipul de clădire sau încăpere | Categoria de ambianță | Temperatura operativă θ_OP [°C] | |
 | --- | --- | --- | --- |
-| minimă pentru încălzire Îmbrăcăminte 1,0 clo | maximă pentru răcire Îmbrăcăminte 0,5 clo | | |
+| | | minimă pentru încălzire Îmbrăcăminte 1,0 clo | maximă pentru răcire Îmbrăcăminte 0,5 clo |
 | Clădiri de locuit (camere de zi, dormitoare) activitate sedentară - 1,2 met | I | 21,0 | 25,5 |
 | | II | 20,0 | 26,0 |
 | | III | 18,0 | 27,0 |
