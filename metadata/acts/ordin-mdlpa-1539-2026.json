@@ -1,0 +1,97 @@
+{
+  "title": "Ordin nr. 1.539 din 4 decembrie 2026 pentru aprobarea reglementării tehnice „Cod de proiectare seismică - Partea I - Prevederi de proiectare pentru clădiri, indicativ P 100-1/2025”",
+  "short_title": "Ordinul MDLPA nr. 1.539/2026",
+  "canonical_citation": "Ordinul MDLPA nr. 1.539/2026",
+  "type": "ordin",
+  "number": "1.539",
+  "year": 2026,
+  "issuer": "Ministerul Dezvoltării, Lucrărilor Publice și Administrației",
+  "issuing_body_kind": "minister",
+  "domain": "calitate",
+  "topics": [
+    "seismic",
+    "proiectare-seismica",
+    "cod-proiectare",
+    "cladiri",
+    "p100"
+  ],
+  "status": "unknown",
+  "issue_date": "2026-12-04",
+  "publication_date": "2026-12-21",
+  "publication_medium": "monitorul-oficial",
+  "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358",
+  "official_source": "Portal Legislativ — Ordinul nr. 1.539/04.12.2026; Monitorul Oficial al României, Partea I, nr. 1042 din 21 decembrie 2026",
+  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358",
+  "version_kind": "original",
+  "last_checked": "2026-12-30",
+  "version": "Forma originală a ordinului; reglementarea tehnică P 100-1/2025 este anexată și publicată în M.Of. nr. 1042 bis. Import metadata-only: textul ordinului și anexa nu sunt reproduse.",
+  "article_count": 5,
+  "annex_count": 1,
+  "import_method": "metadata-only",
+  "rights_note": "Ordinul abrogă Ordinul viceprim-ministrului, ministrul dezvoltării regionale și administrației publice nr. 2.465/2013 (P 100-1/2013) la 24 luni de la publicare, cu excepții prevăzute la art. 4 și referință pentru P 100-3/2019 până la revizuirea acestuia. Perioada de tranziție de 24 luni: aplicare obligatorie la 24 luni; aplicare anticipată la solicitare investitor/beneficiar. Excepții pentru proiecte avansate (aviz pornit, proceduri achiziție, proiecte execuție, aviz/execuție depuse, indicatori tehnico-economici aprobați, autorizație construcție, contract finanțare, lucrări în execuție). Proiecte cu certificat urbanism valid dar fără aviz pornit SE APLICĂ noul cod. Status unknown păstrat; effective_date omisă din cauza regimului diferențiat (intrare în vigoare la publicare, aplicare obligatorie la 24 luni).",
+  "relationships": [
+    {
+      "type": "references",
+      "target": "lege-169-2026",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 377 alin. (3) din Legea nr. 169/2026 privind Codul amenajării teritoriului, urbanismului și construcțiilor.",
+      "source_article": "Preambul",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "type": "references",
+      "target": "hg-203-2003",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 2 din Regulamentul privind activitatea de reglementare în construcții și categoriile de cheltuieli aferente, aprobat prin HG nr. 203/2003.",
+      "source_article": "Preambul",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "type": "references",
+      "target": "hg-477-2020",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 5 pct. 31) din HG nr. 477/2020 privind organizarea și funcționarea Ministerului Dezvoltării, Lucrărilor Publice și Administrației și art. 12 alin. (6) din același hotărâre pentru procedura de notificare UE.",
+      "source_article": "Preambul",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "type": "references",
+      "target": "normativ-p100-1-2013",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 5 alin. (1) abrogă Ordinul nr. 2.465/2013 (P 100-1/2013) la 24 luni de la publicare; alin. (2) menține aplicația sa pentru excepțiile art. 4 și ca referință pentru P 100-3/2019.",
+      "source_article": "Art. 5",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "type": "references",
+      "target": "normativ-p100-3-2019",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 5 alin. (2) lit. b) menține P 100-1/2013 ca referință normativă pentru P 100-3/2019 până la revizuirea acestuia.",
+      "source_article": "Art. 5",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30"
+    }
+  ],
+  "tags": [
+    "mdlpa",
+    "seismic",
+    "proiectare-seismica",
+    "cladiri",
+    "p100",
+    "calitate"
+  ]
+}

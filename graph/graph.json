@@ -1678,6 +1678,14 @@
       "import_method": "metadata-only"
     },
     {
+      "id": "ordin-mdlpa-1539-2026",
+      "label": "Ordinul MDLPA nr. 1.539/2026",
+      "type": "ordin",
+      "domain": "calitate",
+      "status": "unknown",
+      "import_method": "metadata-only"
+    },
+    {
       "id": "ordin-mdlpa-171-2023",
       "label": "Ordin MDLPA 171/2023",
       "type": "ordin",
@@ -6375,6 +6383,71 @@
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/311709"
     },
     {
+      "source": "ordin-mdlpa-1539-2026",
+      "target": "hg-203-2003",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 2 din Regulamentul privind activitatea de reglementare în construcții și categoriile de cheltuieli aferente, aprobat prin HG nr. 203/2003.",
+      "source_article": "Preambul",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358"
+    },
+    {
+      "source": "ordin-mdlpa-1539-2026",
+      "target": "hg-477-2020",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 5 pct. 31) din HG nr. 477/2020 privind organizarea și funcționarea Ministerului Dezvoltării, Lucrărilor Publice și Administrației și art. 12 alin. (6) din același hotărâre pentru procedura de notificare UE.",
+      "source_article": "Preambul",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358"
+    },
+    {
+      "source": "ordin-mdlpa-1539-2026",
+      "target": "lege-169-2026",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 377 alin. (3) din Legea nr. 169/2026 privind Codul amenajării teritoriului, urbanismului și construcțiilor.",
+      "source_article": "Preambul",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358"
+    },
+    {
+      "source": "ordin-mdlpa-1539-2026",
+      "target": "normativ-p100-1-2013",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 5 alin. (1) abrogă Ordinul nr. 2.465/2013 (P 100-1/2013) la 24 luni de la publicare; alin. (2) menține aplicația sa pentru excepțiile art. 4 și ca referință pentru P 100-3/2019.",
+      "source_article": "Art. 5",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358"
+    },
+    {
+      "source": "ordin-mdlpa-1539-2026",
+      "target": "normativ-p100-3-2019",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 5 alin. (2) lit. b) menține P 100-1/2013 ca referință normativă pentru P 100-3/2019 până la revizuirea acestuia.",
+      "source_article": "Art. 5",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317358"
+    },
+    {
       "source": "ordin-mdlpa-171-2023",
       "target": "hg-203-2003",
       "relationship": "implements",
@@ -9339,8 +9412,8 @@
     }
   ],
   "stats": {
-    "total_nodes": 304,
-    "confirmed_edges": 586,
+    "total_nodes": 305,
+    "confirmed_edges": 591,
     "auto_detected_edges": 48,
     "unresolved_skipped": 0
   }

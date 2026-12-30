@@ -1,16 +1,16 @@
 # Repository Health Report
 
-Generated: 2026-12-30T03:15:10.656Z
+Generated: 2026-12-30T05:43:22.729Z
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
-| Total metadata entries | 304 |
+| Total metadata entries | 305 |
 | Full-text acts | 81 |
-| Metadata-only acts | 223 |
-| Import log files | 342 |
-| Total relationship links | 570 |
+| Metadata-only acts | 224 |
+| Import log files | 343 |
+| Total relationship links | 575 |
 | Unique domains | 12 |
 | Unique issuers | 5 |
 
@@ -227,6 +227,7 @@ Generated: 2026-12-30T03:15:10.656Z
 | ordin-mdlpa-1022-2026 | ✗ | ✓ | ✓ | — | 2 | ✓ |
 | ordin-mdlpa-1129-2022 | ✗ | ✓ | ✓ | — | 3 | ✓ |
 | ordin-mdlpa-1322-2023 | ✗ | ✓ | ✓ | — | 2 | ✓ |
+| ordin-mdlpa-1539-2026 | ✗ | ✓ | ✓ | — | 5 | ✓ |
 | ordin-mdlpa-171-2023 | ✗ | ✓ | ✓ | — | 2 | ✓ |
 | ordin-mdlpa-172-2023 | ✗ | ✓ | ✓ | — | 2 | ✓ |
 | ordin-mdlpa-205-2023 | ✗ | ✓ | ✓ | — | 2 | ✓ |
@@ -329,7 +330,7 @@ Generated: 2026-12-30T03:15:10.656Z
 
 | Value | Count |
 | --- | --- |
-| calitate | 116 |
+| calitate | 117 |
 | urbanism | 45 |
 | executie | 37 |
 | anre | 21 |
@@ -346,7 +347,7 @@ Generated: 2026-12-30T03:15:10.656Z
 
 | Value | Count |
 | --- | --- |
-| minister | 154 |
+| minister | 155 |
 | guvern | 70 |
 | parlament | 51 |
 | autoritate | 20 |
@@ -361,7 +362,7 @@ Generated: 2026-12-30T03:15:10.656Z
 | 2022 | 24 |
 | 2024 | 24 |
 | 2010 | 23 |
-| 2026 | 15 |
+| 2026 | 16 |
 | 2016 | 14 |
 | 2020 | 11 |
 | 2006 | 10 |
@@ -395,7 +396,7 @@ Generated: 2026-12-30T03:15:10.656Z
 
 | Value | Count |
 | --- | --- |
-| metadata-only | 223 |
+| metadata-only | 224 |
 | full-text | 37 |
 | printable HTML → Markdown | 7 |
 | official printable HTML → Markdown | 6 |
