@@ -1,0 +1,61 @@
+{
+  "title": "Ordin nr. 845 din 12 octombrie 2015 privind aprobarea reglementării tehnice \"Normativ pentru proiectarea, executarea și exploatarea instalațiilor de încălzire centrală (revizuire și comasare normativele I 13-2002 și I 13/1-2002)\", indicativ I 13-2015",
+  "short_title": "Ordinul MDRAP nr. 845/2015",
+  "canonical_citation": "Ordinul MDRAP nr. 845/2015",
+  "type": "ordin",
+  "number": "845",
+  "year": "2015",
+  "issuer": "Ministerul Dezvoltării Regionale și Administrației Publice",
+  "issuing_body_kind": "minister",
+  "domain": "executie",
+  "topics": [
+    "instalatii-incalzire",
+    "reglementari-tehnice",
+    "incalzire-centrala"
+  ],
+  "status": "unknown",
+  "issue_date": "2015-10-12",
+  "publication_date": "2015-12-02",
+  "publication_medium": "monitorul-oficial",
+  "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/264858",
+  "official_source": "Portal Legislativ — legislatie.just.ro; Monitorul Oficial al României, Partea I, nr. 897 și nr. 897 bis din 2 decembrie 2015",
+  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/264858",
+  "version_kind": "consolidat",
+  "consolidated_as_of": "2023-03-15",
+  "last_checked": "2026-12-30",
+  "version": "Forma consolidată afișată de Portal Legislativ, cu istoricul consolidărilor până la 15 martie 2023. Textul ordinului și reglementarea tehnică din anexă nu sunt importate.",
+  "article_count": 3,
+  "annex_count": 1,
+  "import_method": "metadata-only",
+  "rights_note": "Portalul Legislativ confirmă identitatea, emitentul, titlul, publicarea și structura ordinului: trei articole și o anexă care face parte integrantă din ordin. Art. 2 prevede intrarea în vigoare la 30 de zile de la publicare; effective_date este omisă pentru a păstra separat regula explicită și calculul calendaristic. Statusul curent rămâne unknown. Art. 3 spune că ordinele nr. 930/2002 și nr. 929/2002 își încetează aplicabilitatea la intrarea în vigoare; acestea nu au fișe locale confirmate și nu sunt adăugate ca relații. Import metadata-only: textul tehnic și anexa nu sunt reproduse.",
+  "relationships": [
+    {
+      "type": "references",
+      "target": "lege-10-1995",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 43 alin. (5) lit. a) și art. 10 din Legea nr. 10/1995.",
+      "source_article": "Preambul",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/264858",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "type": "references",
+      "target": "hg-203-2003",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 2 alin. (3) și (4) din Regulamentul aprobat prin HG nr. 203/2003.",
+      "source_article": "Preambul",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/264858",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30"
+    }
+  ],
+  "tags": [
+    "mdrap",
+    "instalatii-incalzire",
+    "incalzire-centrala",
+    "normativ-i13-2015"
+  ]
+}

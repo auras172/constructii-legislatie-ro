@@ -2014,6 +2014,14 @@
       "import_method": "metadata-only"
     },
     {
+      "id": "ordin-mdrap-845-2015",
+      "label": "Ordinul MDRAP nr. 845/2015",
+      "type": "ordin",
+      "domain": "executie",
+      "status": "unknown",
+      "import_method": "metadata-only"
+    },
+    {
       "id": "ordin-mdrl-119-2009",
       "label": "Ordin MDRL 119/2009",
       "type": "ordin",
@@ -7890,6 +7898,32 @@
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/156502"
     },
     {
+      "source": "ordin-mdrap-845-2015",
+      "target": "hg-203-2003",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 2 alin. (3) și (4) din Regulamentul aprobat prin HG nr. 203/2003.",
+      "source_article": "Preambul",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/264858"
+    },
+    {
+      "source": "ordin-mdrap-845-2015",
+      "target": "lege-10-1995",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Preambulul citează art. 43 alin. (5) lit. a) și art. 10 din Legea nr. 10/1995.",
+      "source_article": "Preambul",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/264858"
+    },
+    {
       "source": "ordin-mdrl-119-2009",
       "target": "lege-50-1991",
       "relationship": "references",
@@ -9305,8 +9339,8 @@
     }
   ],
   "stats": {
-    "total_nodes": 303,
-    "confirmed_edges": 584,
+    "total_nodes": 304,
+    "confirmed_edges": 586,
     "auto_detected_edges": 48,
     "unresolved_skipped": 0
   }
