@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2026-12-30T18:48:02.626Z",
+  "generated_at": "2026-12-30T21:46:10.344Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -213,7 +213,7 @@
     },
     {
       "slug": "hg-1-2018",
-      "title": "Hotărârea Guvernului nr. 1 din 10 ianuarie 2018 pentru aprobarea condițiilor generale și specifice, precum și a modelului-cadru de acord contractual pentru contractele de achiziție publică și contractele de achiziție sectorială de lucrări aferente unor obiective de investiții finanțate din fonduri publice, inclusiv fonduri europene nenrambursabile, cu valoare estimată egală sau mai mare decât pragul prevăzut la art. 7 alin. (1) lit. a) din Legea nr. 98/2016",
+      "title": "Hotărârea Guvernului nr. 1 din 10 ianuarie 2018 pentru aprobarea condițiilor generale și specifice, precum și a modelului-cadru de acord contractual pentru contractele de achiziție publică și contractele de achiziție sectorială de lucrări aferente unor obiective de investiții finanțate din fonduri publice, inclusiv fonduri europene nerambursabile, cu valoare estimată egală sau mai mare decât pragul prevăzut la art. 7 alin. (1) lit. a) din Legea nr. 98/2016",
       "short_title": "HG nr. 1/2018 — condiții contractuale achiziții publice lucrări",
       "type": "hotarare",
       "domain": "autorizatii",
