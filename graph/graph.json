@@ -534,6 +534,14 @@
       "import_method": "metadata-only"
     },
     {
+      "id": "lege-153-2011",
+      "label": "Legea 153/2011 — calitate arhitectural-ambientală clădiri",
+      "type": "lege",
+      "domain": "autorizatii",
+      "status": "active",
+      "import_method": "metadata-only"
+    },
+    {
       "id": "lege-163-2016",
       "label": "Legea 163/2016",
       "type": "lege",
@@ -3677,6 +3685,45 @@
       "reviewed_by": "codex",
       "reviewed_at": "2026-08-16",
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130188"
+    },
+    {
+      "source": "lege-153-2011",
+      "target": "lege-10-1995",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Legea prevăză obligații de calitate în construcții referitoare la Legea nr. 10/1995.",
+      "source_article": "Art. 27, Art. 28",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008"
+    },
+    {
+      "source": "lege-153-2011",
+      "target": "lege-50-1991",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Legea face referire la procedurile de autorizare a lucrărilor de construcții prevăzute de Legea nr. 50/1991.",
+      "source_article": "Art. 6, Art. 8",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008"
+    },
+    {
+      "source": "lege-153-2011",
+      "target": "normativ-np015-2022",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Legea prevăză regulamente de intervenție care cuprind caracteristici urbanistice, estetice și arhitecturale, corelate cu normativul pentru clădiri spitalicești NP 015-2022.",
+      "source_article": "Art. 4, Art. 11",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008"
     },
     {
       "source": "lege-163-2016",
@@ -9500,8 +9547,8 @@
     }
   ],
   "stats": {
-    "total_nodes": 306,
-    "confirmed_edges": 599,
+    "total_nodes": 307,
+    "confirmed_edges": 602,
     "auto_detected_edges": 48,
     "unresolved_skipped": 0
   }

@@ -1,0 +1,81 @@
+{
+  "title": "Legea nr. 153 din 5 iulie 2011 privind măsuri de creștere a calității arhitectural-ambientale a clădirilor",
+  "short_title": "Legea 153/2011 — calitate arhitectural-ambientală clădiri",
+  "canonical_citation": "Legea nr. 153/2011",
+  "type": "lege",
+  "number": "153",
+  "year": 2011,
+  "issuer": "Parlamentul României",
+  "issuing_body_kind": "parlament",
+  "domain": "autorizatii",
+  "topics": [
+    "calitate-arhitecturala",
+    "interventie-cladiri",
+    "reabilitare-anvelope",
+    "regulament-interventie",
+    "calitate-ambientala",
+    "sancțiuni-cladiri",
+    "finantare-interventii"
+  ],
+  "status": "active",
+  "issue_date": "2011-07-05",
+  "effective_date": "2011-08-10",
+  "publication_date": "2011-07-11",
+  "publication_medium": "monitorul-oficial",
+  "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008",
+  "official_source": "Portal Legislativ — Legea nr. 153/05.07.2011; Monitorul Oficial al României, Partea I, nr. 493 din 11 iulie 2011",
+  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008",
+  "version_kind": "original",
+  "consolidated_as_of": "2011-07-11",
+  "last_checked": "2026-12-31",
+  "version": "Forma originală a legii; 2 anexe (formular notificare, conținut-cadru notă tehnică). Import metadata-only: textul integral nu este reprodus.",
+  "article_count": 39,
+  "annex_count": 2,
+  "import_method": "metadata-only",
+  "rights_note": "Legea stabilește măsuri pentru creșterea calității arhitectural-ambientale a clădirilor prin intervenții de reabilitare structural-arhitecturală a anvelopei. Intrarea în vigoare la 30 zile de la publicare (art. 39). Include 2 anexe: formular notificare și conținut-cadru notă tehnică de constatare. Finanțare propriu, cu excepții pentru protecție socială, monumente istorice, zone protejate. Facilități: scutire taxe autorizație construire, cote ISC/CSC, impozit clădiri 5 ani. Sancțiuni amendă 2.000–15.000 lei pentru neîndeplinire obligativelor (art. 30–31). Status active confirmat prin Portal Legislativ.",
+  "relationships": [
+    {
+      "type": "references",
+      "target": "lege-50-1991",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Legea face referire la procedurile de autorizare a lucrărilor de construcții prevăzute de Legea nr. 50/1991.",
+      "source_article": "Art. 6, Art. 8",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "type": "references",
+      "target": "lege-10-1995",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Legea prevăză obligații de calitate în construcții referitoare la Legea nr. 10/1995.",
+      "source_article": "Art. 27, Art. 28",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "type": "references",
+      "target": "normativ-np015-2022",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Legea prevăză regulamente de intervenție care cuprind caracteristici urbanistice, estetice și arhitecturale, corelate cu normativul pentru clădiri spitalicești NP 015-2022.",
+      "source_article": "Art. 4, Art. 11",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31"
+    }
+  ],
+  "tags": [
+    "parlament",
+    "calitate-arhitecturala",
+    "interventie-cladiri",
+    "reabilitare-anvelope",
+    "regulament-interventie",
+    "calitate-ambientala",
+    "sancțiuni",
+    "finantare"
+  ]
+}
