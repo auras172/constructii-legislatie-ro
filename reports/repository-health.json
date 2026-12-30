@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T03:15:10.656Z",
+  "generated_at": "2026-12-30T05:43:22.729Z",
   "summary": {
-    "total_metadata_entries": 304,
+    "total_metadata_entries": 305,
     "total_full_text_acts": 81,
-    "total_metadata_only_acts": 223,
-    "total_import_logs": 342,
-    "total_relationship_links": 570,
+    "total_metadata_only_acts": 224,
+    "total_import_logs": 343,
+    "total_relationship_links": 575,
     "total_unique_domains": 12,
     "total_unique_issuers": 5
   },
@@ -1892,6 +1892,15 @@
       "provenance": true
     },
     {
+      "slug": "ordin-mdlpa-1539-2026",
+      "full_text": false,
+      "metadata": true,
+      "import_log": true,
+      "official_markers": null,
+      "relationships": 5,
+      "provenance": true
+    },
+    {
       "slug": "ordin-mdlpa-171-2023",
       "full_text": false,
       "metadata": true,
@@ -2751,7 +2760,7 @@
     "domains": {
       "urbanism": 45,
       "executie": 37,
-      "calitate": 116,
+      "calitate": 117,
       "nzeb": 14,
       "anre": 21,
       "mediu": 12,
@@ -2763,7 +2772,7 @@
       "autorizatii": 11
     },
     "issuers": {
-      "minister": 154,
+      "minister": 155,
       "guvern": 70,
       "parlament": 51,
       "other": 9,
@@ -2803,11 +2812,11 @@
       "2023": 39,
       "2024": 24,
       "2025": 25,
-      "2026": 15
+      "2026": 16
     },
     "import_methods": {
       "printable HTML → Markdown": 7,
-      "metadata-only": 223,
+      "metadata-only": 224,
       "Portal Legislativ forma printabilă (ordin) + anexă tehnică oficială → parser HTML structural → Markdown combinat": 1,
       "full-text": 37,
       "Portal Legislativ forme HTML oficiale (hotărâre + regulament separat) → extracție structurală mecanică → Markdown combinat": 3,
