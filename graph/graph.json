@@ -94,6 +94,14 @@
       "import_method": "metadata-only"
     },
     {
+      "id": "hg-1-2018",
+      "label": "HG nr. 1/2018 — condiții contractuale achiziții publice lucrări",
+      "type": "hotarare",
+      "domain": "autorizatii",
+      "status": "unknown",
+      "import_method": "metadata-only"
+    },
+    {
       "id": "hg-1028-2013",
       "label": "HG 1028/2013 privind abrogarea HG 90/2008",
       "type": "hotarare",
@@ -2626,6 +2634,86 @@
       "source_url": "https://legislatie.just.ro/public/DetaliiDocument/275502",
       "evidence_path": "import-log/2026-08-06-ghid-rtc8-2022.md",
       "notes": "Structured annotation for the existing related_acts edge; no topic-only relationships are added."
+    },
+    {
+      "source": "hg-1-2018",
+      "target": "lege-100-2016",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 4 prevede aplicarea cu respectarea integră a Legii nr. 100/2016.",
+      "source_article": "Art. 4",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/196640"
+    },
+    {
+      "source": "hg-1-2018",
+      "target": "lege-100-2016",
+      "relationship": "related",
+      "review_status": "confirmed",
+      "evidence": "metadata/acts/hg-1-2018.json"
+    },
+    {
+      "source": "hg-1-2018",
+      "target": "lege-101-2016",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 4 prevede aplicarea cu respectarea integră a Legii nr. 101/2016.",
+      "source_article": "Art. 4",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/196640"
+    },
+    {
+      "source": "hg-1-2018",
+      "target": "lege-101-2016",
+      "relationship": "related",
+      "review_status": "confirmed",
+      "evidence": "metadata/acts/hg-1-2018.json"
+    },
+    {
+      "source": "hg-1-2018",
+      "target": "lege-98-2016",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 1 și Art. 4 fac referire la pragul prevăzut la art. 7 alin. (1) lit. a) din Legea nr. 98/2016 și respectarea integră a Legii nr. 98/2016.",
+      "source_article": "Art. 1, Art. 4",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/196640"
+    },
+    {
+      "source": "hg-1-2018",
+      "target": "lege-98-2016",
+      "relationship": "related",
+      "review_status": "confirmed",
+      "evidence": "metadata/acts/hg-1-2018.json"
+    },
+    {
+      "source": "hg-1-2018",
+      "target": "lege-99-2016",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 4 prevede aplicarea cu respectarea integră a Legii nr. 99/2016.",
+      "source_article": "Art. 4",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/196640"
+    },
+    {
+      "source": "hg-1-2018",
+      "target": "lege-99-2016",
+      "relationship": "related",
+      "review_status": "confirmed",
+      "evidence": "metadata/acts/hg-1-2018.json"
     },
     {
       "source": "hg-1236-2012",
@@ -9412,8 +9500,8 @@
     }
   ],
   "stats": {
-    "total_nodes": 305,
-    "confirmed_edges": 591,
+    "total_nodes": 306,
+    "confirmed_edges": 599,
     "auto_detected_edges": 48,
     "unresolved_skipped": 0
   }

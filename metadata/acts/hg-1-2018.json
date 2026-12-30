@@ -1,0 +1,95 @@
+{
+  "title": "Hotărârea Guvernului nr. 1 din 10 ianuarie 2018 pentru aprobarea condițiilor generale și specifice, precum și a modelului-cadru de acord contractual pentru contractele de achiziție publică și contractele de achiziție sectorială de lucrări aferente unor obiective de investiții finanțate din fonduri publice, inclusiv fonduri europene nenrambursabile, cu valoare estimată egală sau mai mare decât pragul prevăzut la art. 7 alin. (1) lit. a) din Legea nr. 98/2016",
+  "short_title": "HG nr. 1/2018 — condiții contractuale achiziții publice lucrări",
+  "canonical_citation": "Hotărârea Guvernului nr. 1/2018",
+  "type": "hotarare",
+  "number": "1",
+  "year": 2018,
+  "issuer": "Guvernul României",
+  "issuing_body_kind": "guvern",
+  "domain": "autorizatii",
+  "topics": [
+    "achizitii-publice",
+    "lucrari-constructii",
+    "conditii-contractuale",
+    "contracte-achizitie",
+    "fonduri-publice",
+    "fonduri-ue"
+  ],
+  "status": "unknown",
+  "issue_date": "2018-01-10",
+  "publication_date": "2018-01-11",
+  "publication_medium": "monitorul-oficial",
+  "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/196640",
+  "official_source": "Portal Legislativ — Hotărârea Guvernului nr. 1/10.01.2018; Monitorul Oficial al României, Partea I, nr. 26 din 11 ianuarie 2018",
+  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/196640",
+  "version_kind": "original",
+  "last_checked": "2026-12-30",
+  "version": "Forma originală a hotărârii; anexele 1 și 2 (condiții generale, specifice și model-cadru acord contractual) sunt publicate în M.Of. nr. 26 bis. Import metadata-only: textul integral nu este reprodus.",
+  "article_count": 5,
+  "annex_count": 2,
+  "import_method": "metadata-only",
+  "rights_note": "Hotărârea aproabă condiții pentru două tipuri de contracte: (1) execuție lucrări (Anexa 1) și (2) proiectare și execuție lucrări (Anexa 2), cu valoare estimată ≥ prag art. 7 alin. (1) lit. a) Legea 98/2016. Dispoziții transitoare (Art. 3): se aplică procedurilor inițiate după intrare în vigoare; procedurile în curs rămân la legislația de la inițiere; proiecte PNDR aprobate anterior nu sunt acoperite. Condițiile se aplică cu respectarea integră a Legilor 98/2016, 99/2016, 100/2016, 101/2016 (Art. 4). Status unknown păstrat; effective_date omisă (intrare în vigoare la publicare, fără clauză explicită de dată calendaristică).",
+  "related_acts": [
+    "lege-98-2016",
+    "lege-99-2016",
+    "lege-100-2016",
+    "lege-101-2016"
+  ],
+  "relationships": [
+    {
+      "type": "references",
+      "target": "lege-98-2016",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 1 și Art. 4 fac referire la pragul prevăzut la art. 7 alin. (1) lit. a) din Legea nr. 98/2016 și respectarea integră a Legii nr. 98/2016.",
+      "source_article": "Art. 1, Art. 4",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/196640",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "type": "references",
+      "target": "lege-99-2016",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 4 prevede aplicarea cu respectarea integră a Legii nr. 99/2016.",
+      "source_article": "Art. 4",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/196640",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "type": "references",
+      "target": "lege-100-2016",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 4 prevede aplicarea cu respectarea integră a Legii nr. 100/2016.",
+      "source_article": "Art. 4",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/196640",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "type": "references",
+      "target": "lege-101-2016",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 4 prevede aplicarea cu respectarea integră a Legii nr. 101/2016.",
+      "source_article": "Art. 4",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/196640",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-30"
+    }
+  ],
+  "tags": [
+    "guvern",
+    "achizitii-publice",
+    "lucrari-constructii",
+    "conditii-contractuale",
+    "contracte-achizitie",
+    "fonduri-publice",
+    "fonduri-ue",
+    "legislatie-achizitii"
+  ]
+}

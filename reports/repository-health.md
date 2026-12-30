@@ -1,16 +1,16 @@
 # Repository Health Report
 
-Generated: 2026-12-30T05:43:22.729Z
+Generated: 2026-12-30T18:27:57.310Z
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
-| Total metadata entries | 305 |
+| Total metadata entries | 306 |
 | Full-text acts | 81 |
-| Metadata-only acts | 224 |
-| Import log files | 343 |
-| Total relationship links | 575 |
+| Metadata-only acts | 225 |
+| Import log files | 344 |
+| Total relationship links | 579 |
 | Unique domains | 12 |
 | Unique issuers | 5 |
 
@@ -29,6 +29,7 @@ Generated: 2026-12-30T05:43:22.729Z
 | ghid-rtc6-2022 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
 | ghid-rtc7-2022 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
 | ghid-rtc8-2022 | ✗ | ✓ | ✓ | — | 1 | ✓ |
+| hg-1-2018 | ✗ | ✓ | ✓ | — | 4 | ✓ |
 | hg-1028-2013 | ✗ | ✓ | ✓ | — | 0 | ✓ |
 | hg-1076-2004 | ✗ | ✓ | ✓ | — | 0 | ✓ |
 | hg-1236-2012 | ✓ | ✓ | ✓ | ✓ | 1 | ✓ |
@@ -337,8 +338,8 @@ Generated: 2026-12-30T05:43:22.729Z
 | iscir | 17 |
 | incendiu | 16 |
 | nzeb | 14 |
+| autorizatii | 12 |
 | mediu | 12 |
-| autorizatii | 11 |
 | isc | 7 |
 | receptie | 5 |
 | munca | 3 |
@@ -348,7 +349,7 @@ Generated: 2026-12-30T05:43:22.729Z
 | Value | Count |
 | --- | --- |
 | minister | 155 |
-| guvern | 70 |
+| guvern | 71 |
 | parlament | 51 |
 | autoritate | 20 |
 | other | 9 |
@@ -364,10 +365,10 @@ Generated: 2026-12-30T05:43:22.729Z
 | 2010 | 23 |
 | 2026 | 16 |
 | 2016 | 14 |
+| 2018 | 11 |
 | 2020 | 11 |
 | 2006 | 10 |
 | 2014 | 10 |
-| 2018 | 10 |
 | 2021 | 10 |
 | 2013 | 8 |
 | 2005 | 7 |
@@ -396,7 +397,7 @@ Generated: 2026-12-30T05:43:22.729Z
 
 | Value | Count |
 | --- | --- |
-| metadata-only | 224 |
+| metadata-only | 225 |
 | full-text | 37 |
 | printable HTML → Markdown | 7 |
 | official printable HTML → Markdown | 6 |

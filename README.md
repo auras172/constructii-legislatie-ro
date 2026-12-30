@@ -15,10 +15,10 @@ See [INDEX.md](./INDEX.md) for the current corpus snapshot and navigation to the
 <!-- CORPUS_SNAPSHOT_START -->
 | Acts | Full-text | Metadata-only | Health | License | OCKI |
 |------|-----------|---------------|--------|---------|------|
-| [305](./INDEX.md) | 81 | 224 | [100/100](./reports/repository-health.md) | [MIT](./ocki-manifest.json) | [v1](./ocki-manifest.json) |
+| [306](./INDEX.md) | 81 | 225 | [100/100](./reports/repository-health.md) | [MIT](./ocki-manifest.json) | [v1](./ocki-manifest.json) |
 
-> Metadata records 206 acts as `unknown`. Health measures repository integrity and artifact consistency; it does not certify legal validity.
-> Graph: 305 nodes, 591 confirmed relationships, 48 auto-detected references, 0 unresolved.
+> Metadata records 207 acts as `unknown`. Health measures repository integrity and artifact consistency; it does not certify legal validity.
+> Graph: 306 nodes, 599 confirmed relationships, 48 auto-detected references, 0 unresolved.
 <!-- CORPUS_SNAPSHOT_END -->
 
 ## Why this project
