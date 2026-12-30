@@ -1,16 +1,16 @@
 # Repository Health Report
 
-Generated: 2026-12-29T18:18:39.153Z
+Generated: 2026-12-30T03:15:10.656Z
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
-| Total metadata entries | 303 |
+| Total metadata entries | 304 |
 | Full-text acts | 81 |
-| Metadata-only acts | 222 |
-| Import log files | 341 |
-| Total relationship links | 568 |
+| Metadata-only acts | 223 |
+| Import log files | 342 |
+| Total relationship links | 570 |
 | Unique domains | 12 |
 | Unique issuers | 5 |
 
@@ -269,6 +269,7 @@ Generated: 2026-12-29T18:18:39.153Z
 | ordin-mdrap-2264-2018 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | ordin-mdrap-233-2016 | ✗ | ✓ | ✓ | — | 3 | ✓ |
 | ordin-mdrap-374-2014 | ✗ | ✓ | ✓ | — | 1 | ✓ |
+| ordin-mdrap-845-2015 | ✗ | ✓ | ✓ | — | 2 | ✓ |
 | ordin-mdrl-119-2009 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | ordin-mdrt-1496-2011 | ✗ | ✓ | ✓ | — | 6 | ✓ |
 | ordin-mdrt-1530-2012 | ✗ | ✓ | ✓ | — | 2 | ✓ |
@@ -330,7 +331,7 @@ Generated: 2026-12-29T18:18:39.153Z
 | --- | --- |
 | calitate | 116 |
 | urbanism | 45 |
-| executie | 36 |
+| executie | 37 |
 | anre | 21 |
 | iscir | 17 |
 | incendiu | 16 |
@@ -345,7 +346,7 @@ Generated: 2026-12-29T18:18:39.153Z
 
 | Value | Count |
 | --- | --- |
-| minister | 153 |
+| minister | 154 |
 | guvern | 70 |
 | parlament | 51 |
 | autoritate | 20 |
@@ -378,10 +379,10 @@ Generated: 2026-12-29T18:18:39.153Z
 | 2019 | 5 |
 | 2002 | 4 |
 | 2007 | 4 |
+| 2015 | 4 |
 | 1994 | 3 |
 | 2003 | 3 |
 | 2008 | 3 |
-| 2015 | 3 |
 | 1991 | 2 |
 | 1995 | 2 |
 | 1997 | 2 |
@@ -394,7 +395,7 @@ Generated: 2026-12-29T18:18:39.153Z
 
 | Value | Count |
 | --- | --- |
-| metadata-only | 222 |
+| metadata-only | 223 |
 | full-text | 37 |
 | printable HTML → Markdown | 7 |
 | official printable HTML → Markdown | 6 |

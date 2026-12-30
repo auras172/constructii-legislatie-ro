@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T18:18:39.153Z",
+  "generated_at": "2026-12-30T03:15:10.656Z",
   "summary": {
-    "total_metadata_entries": 303,
+    "total_metadata_entries": 304,
     "total_full_text_acts": 81,
-    "total_metadata_only_acts": 222,
-    "total_import_logs": 341,
-    "total_relationship_links": 568,
+    "total_metadata_only_acts": 223,
+    "total_import_logs": 342,
+    "total_relationship_links": 570,
     "total_unique_domains": 12,
     "total_unique_issuers": 5
   },
@@ -2270,6 +2270,15 @@
       "provenance": true
     },
     {
+      "slug": "ordin-mdrap-845-2015",
+      "full_text": false,
+      "metadata": true,
+      "import_log": true,
+      "official_markers": null,
+      "relationships": 2,
+      "provenance": true
+    },
+    {
       "slug": "ordin-mdrl-119-2009",
       "full_text": false,
       "metadata": true,
@@ -2741,7 +2750,7 @@
   "statistics": {
     "domains": {
       "urbanism": 45,
-      "executie": 36,
+      "executie": 37,
       "calitate": 116,
       "nzeb": 14,
       "anre": 21,
@@ -2754,7 +2763,7 @@
       "autorizatii": 11
     },
     "issuers": {
-      "minister": 153,
+      "minister": 154,
       "guvern": 70,
       "parlament": 51,
       "other": 9,
@@ -2783,7 +2792,7 @@
       "2012": 7,
       "2013": 8,
       "2014": 10,
-      "2015": 3,
+      "2015": 4,
       "2016": 14,
       "2017": 5,
       "2018": 10,
@@ -2798,7 +2807,7 @@
     },
     "import_methods": {
       "printable HTML → Markdown": 7,
-      "metadata-only": 222,
+      "metadata-only": 223,
       "Portal Legislativ forma printabilă (ordin) + anexă tehnică oficială → parser HTML structural → Markdown combinat": 1,
       "full-text": 37,
       "Portal Legislativ forme HTML oficiale (hotărâre + regulament separat) → extracție structurală mecanică → Markdown combinat": 3,
