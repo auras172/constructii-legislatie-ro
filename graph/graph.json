@@ -538,7 +538,7 @@
       "label": "Legea 153/2011 — calitate arhitectural-ambientală clădiri",
       "type": "lege",
       "domain": "autorizatii",
-      "status": "active",
+      "status": "unknown",
       "import_method": "metadata-only"
     },
     {
@@ -3693,8 +3693,21 @@
       "review_status": "confirmed",
       "confidence": "confirmed",
       "evidence_type": "explicit_text",
-      "evidence": "Legea prevăză obligații de calitate în construcții referitoare la Legea nr. 10/1995.",
-      "source_article": "Art. 27, Art. 28",
+      "evidence": "Art. 11 alin. (5) face referire la obligațiile de calitate în construcții prevăzute de Legea nr. 10/1995.",
+      "source_article": "Art. 11",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008"
+    },
+    {
+      "source": "lege-153-2011",
+      "target": "lege-422-2001",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 37 face referire la Legea nr. 422/2001 privind protecția monumentelor istorice.",
+      "source_article": "Art. 37",
       "reviewed_by": "codex",
       "reviewed_at": "2026-12-31",
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008"
@@ -3706,21 +3719,8 @@
       "review_status": "confirmed",
       "confidence": "confirmed",
       "evidence_type": "explicit_text",
-      "evidence": "Legea face referire la procedurile de autorizare a lucrărilor de construcții prevăzute de Legea nr. 50/1991.",
-      "source_article": "Art. 6, Art. 8",
-      "reviewed_by": "codex",
-      "reviewed_at": "2026-12-31",
-      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008"
-    },
-    {
-      "source": "lege-153-2011",
-      "target": "normativ-np015-2022",
-      "relationship": "references",
-      "review_status": "confirmed",
-      "confidence": "confirmed",
-      "evidence_type": "explicit_text",
-      "evidence": "Legea prevăză regulamente de intervenție care cuprind caracteristici urbanistice, estetice și arhitecturale, corelate cu normativul pentru clădiri spitalicești NP 015-2022.",
-      "source_article": "Art. 4, Art. 11",
+      "evidence": "Art. 37 face referire explicită la Legea nr. 50/1991 privind autorizarea executării lucrărilor de construcții.",
+      "source_article": "Art. 37",
       "reviewed_by": "codex",
       "reviewed_at": "2026-12-31",
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008"

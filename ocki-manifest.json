@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2026-12-30T23:17:58.835Z",
+  "generated_at": "2026-12-31T07:02:23.539Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -932,7 +932,7 @@
       "short_title": "Legea 153/2011 — calitate arhitectural-ambientală clădiri",
       "type": "lege",
       "domain": "autorizatii",
-      "status": "active",
+      "status": "unknown",
       "import_method": "metadata-only",
       "article_count": 39,
       "anchor_count": 0,
