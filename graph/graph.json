@@ -534,6 +534,14 @@
       "import_method": "metadata-only"
     },
     {
+      "id": "lege-153-2011",
+      "label": "Legea 153/2011 — calitate arhitectural-ambientală clădiri",
+      "type": "lege",
+      "domain": "autorizatii",
+      "status": "unknown",
+      "import_method": "metadata-only"
+    },
+    {
       "id": "lege-163-2016",
       "label": "Legea 163/2016",
       "type": "lege",
@@ -3677,6 +3685,45 @@
       "reviewed_by": "codex",
       "reviewed_at": "2026-08-16",
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130188"
+    },
+    {
+      "source": "lege-153-2011",
+      "target": "lege-10-1995",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 11 alin. (5) face referire la obligațiile de calitate în construcții prevăzute de Legea nr. 10/1995.",
+      "source_article": "Art. 11",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008"
+    },
+    {
+      "source": "lege-153-2011",
+      "target": "lege-422-2001",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 37 face referire la Legea nr. 422/2001 privind protecția monumentelor istorice.",
+      "source_article": "Art. 37",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008"
+    },
+    {
+      "source": "lege-153-2011",
+      "target": "lege-50-1991",
+      "relationship": "references",
+      "review_status": "confirmed",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 37 face referire explicită la Legea nr. 50/1991 privind autorizarea executării lucrărilor de construcții.",
+      "source_article": "Art. 37",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008"
     },
     {
       "source": "lege-163-2016",
@@ -9500,8 +9547,8 @@
     }
   ],
   "stats": {
-    "total_nodes": 306,
-    "confirmed_edges": 599,
+    "total_nodes": 307,
+    "confirmed_edges": 602,
     "auto_detected_edges": 48,
     "unresolved_skipped": 0
   }

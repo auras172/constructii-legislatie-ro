@@ -1,0 +1,81 @@
+{
+  "title": "Legea nr. 153 din 5 iulie 2011 privind măsuri de creștere a calității arhitectural-ambientale a clădirilor",
+  "short_title": "Legea 153/2011 — calitate arhitectural-ambientală clădiri",
+  "canonical_citation": "Legea nr. 153/2011",
+  "type": "lege",
+  "number": "153",
+  "year": 2011,
+  "issuer": "Parlamentul României",
+  "issuing_body_kind": "parlament",
+  "domain": "autorizatii",
+  "topics": [
+    "calitate-arhitecturala",
+    "interventie-cladiri",
+    "reabilitare-anvelope",
+    "regulament-interventie",
+    "calitate-ambientala",
+    "sancțiuni-cladiri",
+    "finantare-interventii"
+  ],
+  "status": "unknown",
+  "issue_date": "2011-07-05",
+  "effective_date": "2011-08-10",
+  "publication_date": "2011-07-11",
+  "publication_medium": "monitorul-oficial",
+  "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008",
+  "official_source": "Portal Legislativ — Legea nr. 153/05.07.2011; Monitorul Oficial al României, Partea I, nr. 493 din 11 iulie 2011",
+  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008",
+  "version_kind": "original",
+  "consolidated_as_of": "2011-07-11",
+  "last_checked": "2026-12-31",
+  "version": "Forma originală a legii; 2 anexe (formular notificare, conținut-cadru notă tehnică). Import metadata-only: textul integral nu este reprodus.",
+  "article_count": 39,
+  "annex_count": 2,
+  "import_method": "metadata-only",
+  "rights_note": "Legea stabilește măsuri pentru creșterea calității arhitectural-ambientale a clădirilor prin intervenții de reabilitare structural-arhitecturală a anvelopei. Intrarea în vigoare la 30 zile de la publicare (art. 39). Include 2 anexe: formular notificare și conținut-cadru notă tehnică de constatare. Finanțare propriu, cu excepții pentru protecție socială, zone protejate. Monumente istorice sunt EXCLUSE din obligativitate (art. 2 lit. c); termen de intervenție 12 luni prelungibil 6 luni, nu se aplică monumentei istorice (art. 9, art. 2 lit. c). Clădirile din zone protejate și zonele de protecție ale monumentelor au regim special (art. 14). Facilități: scutire taxe autorizație construire, cote ISC/CSC; impozit clădiri 5 ani DOAR dacă autoritatea locală hotărăște astfel (art. 35 alin. (2)). Sancțiuni amendă 2.000–15.000 lei pentru neîndeplinire obligativelor (art. 30–31). Status unknown — verificare statut actual necesară.",
+  "relationships": [
+    {
+      "type": "references",
+      "target": "lege-50-1991",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 37 face referire explicită la Legea nr. 50/1991 privind autorizarea executării lucrărilor de construcții.",
+      "source_article": "Art. 37",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "type": "references",
+      "target": "lege-10-1995",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 11 alin. (5) face referire la obligațiile de calitate în construcții prevăzute de Legea nr. 10/1995.",
+      "source_article": "Art. 11",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "type": "references",
+      "target": "lege-422-2001",
+      "confidence": "confirmed",
+      "evidence_type": "explicit_text",
+      "evidence": "Art. 37 face referire la Legea nr. 422/2001 privind protecția monumentelor istorice.",
+      "source_article": "Art. 37",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/130008",
+      "reviewed_by": "codex",
+      "reviewed_at": "2026-12-31"
+    }
+  ],
+  "tags": [
+    "parlament",
+    "calitate-arhitecturala",
+    "interventie-cladiri",
+    "reabilitare-anvelope",
+    "regulament-interventie",
+    "calitate-ambientala",
+    "sancțiuni",
+    "finantare"
+  ]
+}

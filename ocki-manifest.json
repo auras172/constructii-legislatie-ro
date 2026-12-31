@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2026-12-30T21:46:10.344Z",
+  "generated_at": "2026-12-31T07:02:23.539Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -15,11 +15,11 @@
     "wiki_url": "https://github.com/auras172/constructii-legislatie-ro/wiki"
   },
   "content": {
-    "acts_total": 306,
+    "acts_total": 307,
     "acts_full_text": 81,
-    "acts_metadata_only": 225,
+    "acts_metadata_only": 226,
     "article_anchors_total": 7065,
-    "import_logs_total": 344,
+    "import_logs_total": 345,
     "domains": [
       "anre",
       "autorizatii",
@@ -45,7 +45,7 @@
     ]
   },
   "relationships": {
-    "confirmed_relationships": 599,
+    "confirmed_relationships": 602,
     "auto_detected_references": 314,
     "resolved_cross_references": 81
   },
@@ -925,6 +925,19 @@
       "anchor_count": 0,
       "file": "legi/lege-152-1998.md",
       "metadata_file": "metadata/acts/lege-152-1998.json"
+    },
+    {
+      "slug": "lege-153-2011",
+      "title": "Legea nr. 153 din 5 iulie 2011 privind măsuri de creștere a calității arhitectural-ambientale a clădirilor",
+      "short_title": "Legea 153/2011 — calitate arhitectural-ambientală clădiri",
+      "type": "lege",
+      "domain": "autorizatii",
+      "status": "unknown",
+      "import_method": "metadata-only",
+      "article_count": 39,
+      "anchor_count": 0,
+      "file": "legi/lege-153-2011.md",
+      "metadata_file": "metadata/acts/lege-153-2011.json"
     },
     {
       "slug": "lege-163-2016",

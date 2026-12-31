@@ -1,16 +1,16 @@
 # Repository Health Report
 
-Generated: 2026-12-30T21:48:17.419Z
+Generated: 2026-12-31T07:02:03.198Z
 
 ## Summary
 
 | Metric | Value |
 | --- | --- |
-| Total metadata entries | 306 |
+| Total metadata entries | 307 |
 | Full-text acts | 81 |
-| Metadata-only acts | 225 |
-| Import log files | 344 |
-| Total relationship links | 579 |
+| Metadata-only acts | 226 |
+| Import log files | 345 |
+| Total relationship links | 582 |
 | Unique domains | 12 |
 | Unique issuers | 5 |
 
@@ -84,6 +84,7 @@ Generated: 2026-12-30T21:48:17.419Z
 | lege-138-2004 | ✗ | ✓ | ✓ | — | 1 | ✓ |
 | lege-141-2026 | ✗ | ✓ | ✓ | — | 2 | ✓ |
 | lege-152-1998 | ✗ | ✓ | ✓ | — | 1 | ✓ |
+| lege-153-2011 | ✗ | ✓ | ✓ | — | 3 | ✓ |
 | lege-163-2016 | ✗ | ✓ | ✓ | — | 4 | ✓ |
 | lege-169-2026 | ✓ | ✓ | ✓ | ✓ | 5 | ✓ |
 | lege-177-2015 | ✗ | ✓ | ✓ | — | 1 | ✓ |
@@ -338,7 +339,7 @@ Generated: 2026-12-30T21:48:17.419Z
 | iscir | 17 |
 | incendiu | 16 |
 | nzeb | 14 |
-| autorizatii | 12 |
+| autorizatii | 13 |
 | mediu | 12 |
 | isc | 7 |
 | receptie | 5 |
@@ -350,7 +351,7 @@ Generated: 2026-12-30T21:48:17.419Z
 | --- | --- |
 | minister | 155 |
 | guvern | 71 |
-| parlament | 51 |
+| parlament | 52 |
 | autoritate | 20 |
 | other | 9 |
 
@@ -385,19 +386,19 @@ Generated: 2026-12-30T21:48:17.419Z
 | 1994 | 3 |
 | 2003 | 3 |
 | 2008 | 3 |
+| 2011 | 3 |
 | 1991 | 2 |
 | 1995 | 2 |
 | 1997 | 2 |
 | 1998 | 2 |
 | 1999 | 2 |
 | 2000 | 2 |
-| 2011 | 2 |
 
 ### Import Methods
 
 | Value | Count |
 | --- | --- |
-| metadata-only | 225 |
+| metadata-only | 226 |
 | full-text | 37 |
 | printable HTML → Markdown | 7 |
 | official printable HTML → Markdown | 6 |
