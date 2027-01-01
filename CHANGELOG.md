@@ -8,6 +8,12 @@ All notable changes to constructii-legislatie-ro.
 
 ## December 2026
 
+### Infrastructure
+- feat(metadata): import Hotărârea Guvernului nr. 1/2018 (condiții contractuale achiziții publice lucrări) (#692)
+- feat(metadata): import Ordinul MDLPA nr. 1.539/2026 (P 100-1/2025)
+- feat(metadata): import Ordinul MDRAP 845/2015
+- feat(metadata): add Ordinul MDLPA 1022/2026
+
 ### Documentation
 - docs: add security vulnerability reporting policy (#678)
 - docs: document contributor validation workflow (#677)
@@ -15,13 +21,15 @@ All notable changes to constructii-legislatie-ro.
 - docs: reconcile corpus snapshots and inventory (#660)
 
 ### Fixes
-- fix(metadata): add I5-2022 reference to Legea 372/2005
 - fix: address HG 907 review findings (#674)
 
 ### Other
-- fix(full-text): align I5 temperature subheaders
-- fix(full-text): correct I5 anchors and tables
-- feat(full-text): import Normativ I 5-2022 from official Portal Legislativ
+- Merge pull request #691 from auras172/feat/metadata-ordin-mdlpa-1539-2026
+- fix(import-log): correct baseline SHA and relationship count (5 not 6)
+- Merge pull request #690 from auras172/codex/metadata-ordin-mdrp-845-2015
+- Merge pull request #689 from auras172/codex/metadata-ordin-mdlpa-1022-2026
+- docs(import-log): add ordinance YAML frontmatter
+- feat(full-text): import Normativ I 5-2022 (#688)
 - feat(full-text): import Ordinul MDLPA 975/2026 (#687)
 - feat(full-text): upgrade HG 932/2007 (#686)
 - feat(full-text): upgrade Legea 241/2006 (#684)
