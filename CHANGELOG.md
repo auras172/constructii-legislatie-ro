@@ -6,6 +6,11 @@ All notable changes to constructii-legislatie-ro.
 
 ## [Unreleased]
 
+## January 2027
+
+### Other
+- feat(full-text): import HG nr. 1/2018
+
 ## December 2026
 
 ### Infrastructure

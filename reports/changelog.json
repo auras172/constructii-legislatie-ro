@@ -1,6 +1,17 @@
 {
-  "generated_at": "2027-01-01T16:31:15.877Z",
+  "generated_at": "2027-01-01T16:58:43.972Z",
   "months": [
+    {
+      "month": "2027-01",
+      "label": "January 2027",
+      "legislation_added": [],
+      "infrastructure": [],
+      "documentation": [],
+      "fixes": [],
+      "misc": [
+        "feat(full-text): import HG nr. 1/2018"
+      ]
+    },
     {
       "month": "2026-12",
       "label": "December 2026",
