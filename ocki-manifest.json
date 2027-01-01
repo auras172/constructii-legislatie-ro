@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2026-12-30T21:46:10.344Z",
+  "generated_at": "2027-01-01T16:58:43.091Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -16,10 +16,10 @@
   },
   "content": {
     "acts_total": 306,
-    "acts_full_text": 81,
-    "acts_metadata_only": 225,
-    "article_anchors_total": 7065,
-    "import_logs_total": 344,
+    "acts_full_text": 82,
+    "acts_metadata_only": 224,
+    "article_anchors_total": 7070,
+    "import_logs_total": 345,
     "domains": [
       "anre",
       "autorizatii",
@@ -218,9 +218,9 @@
       "type": "hotarare",
       "domain": "autorizatii",
       "status": "unknown",
-      "import_method": "metadata-only",
+      "import_method": "full-text",
       "article_count": 5,
-      "anchor_count": 0,
+      "anchor_count": 5,
       "file": "legi/hg-1-2018.md",
       "metadata_file": "metadata/acts/hg-1-2018.json"
     },

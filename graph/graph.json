@@ -99,7 +99,7 @@
       "type": "hotarare",
       "domain": "autorizatii",
       "status": "unknown",
-      "import_method": "metadata-only"
+      "import_method": "full-text"
     },
     {
       "id": "hg-1028-2013",
