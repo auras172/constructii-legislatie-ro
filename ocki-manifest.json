@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2027-01-01T16:58:43.091Z",
+  "generated_at": "2027-01-01T21:07:37.391Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -16,10 +16,10 @@
   },
   "content": {
     "acts_total": 306,
-    "acts_full_text": 82,
-    "acts_metadata_only": 224,
-    "article_anchors_total": 7070,
-    "import_logs_total": 345,
+    "acts_full_text": 83,
+    "acts_metadata_only": 223,
+    "article_anchors_total": 7150,
+    "import_logs_total": 346,
     "domains": [
       "anre",
       "autorizatii",
@@ -803,9 +803,9 @@
       "type": "lege",
       "domain": "urbanism",
       "status": "unknown",
-      "import_method": "metadata-only",
+      "import_method": "full-text",
       "article_count": 80,
-      "anchor_count": 0,
+      "anchor_count": 80,
       "file": "legi/lege-101-2016.md",
       "metadata_file": "metadata/acts/lege-101-2016.json"
     },

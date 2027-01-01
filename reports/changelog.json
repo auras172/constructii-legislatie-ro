@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:58:43.972Z",
+  "generated_at": "2027-01-01T21:07:39.356Z",
   "months": [
     {
       "month": "2027-01",
@@ -9,7 +9,8 @@
       "documentation": [],
       "fixes": [],
       "misc": [
-        "feat(full-text): import HG nr. 1/2018"
+        "feat(full-text): import HG nr. 1/2018 (#697)",
+        "chore(deps): bump minimatch (#696)"
       ]
     },
     {

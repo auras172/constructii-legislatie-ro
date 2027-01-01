@@ -9,7 +9,8 @@ All notable changes to constructii-legislatie-ro.
 ## January 2027
 
 ### Other
-- feat(full-text): import HG nr. 1/2018
+- feat(full-text): import HG nr. 1/2018 (#697)
+- chore(deps): bump minimatch (#696)
 
 ## December 2026
 
