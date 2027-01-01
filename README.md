@@ -202,6 +202,13 @@ For search and RAG workflows, the repository provides a safer foundation than un
 
 AI-generated output is never authoritative. If an answer cannot be grounded in a verified excerpt and source reference, it must be treated as unverified and routed to manual review.
 
+### Run locally
+
+The [offline RAG and optional MiniGPT tools](./tools/ocki-local/README.md)
+provide free local retrieval and experimental generation. Retrieval needs only
+Python; MiniGPT training additionally needs PyTorch. No hosted model service is
+required.
+
 ## Integration with Radar Meseriasi
 
 Applications such as [Radar Meseriasi](https://radarmeseriasi.ro) can consume this repository as a versioned, reviewable technical knowledge layer.
