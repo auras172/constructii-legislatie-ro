@@ -21,6 +21,9 @@ jobs:
         with:
           node-version: '24'
 
+      - name: Test local RAG retrieval
+        run: python3 -m unittest discover -s tools/ocki-local -p 'test_*.py'
+
       - name: Check whitespace
         run: git diff --check
 
