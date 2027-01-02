@@ -21,15 +21,15 @@
   "publication_medium": "monitorul-oficial",
   "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/265919",
   "official_source": "Portal Legislativ — forma consolidată la 06.04.2023; publicată inițial în M.Of. nr. 393/23.05.2016",
-  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/252180",
+  "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/265919",
   "version_kind": "consolidat",
   "consolidated_as_of": "2023-04-06",
-  "last_checked": "2026-08-26",
-  "version": "Forma consolidată oficială din 06.04.2023, care include modificările aduse prin Legea nr. 75/2023; Portalul afișează și note jurisprudențiale ulterioare.",
+  "last_checked": "2027-01-01",
+  "version": "Forma consolidată oficială din 06.04.2023, care include modificările aduse prin Legea nr. 75/2023; Portalul afișează și note jurisprudențiale ulterioare, păstrate separat în textul oficial importat.",
   "article_count": 80,
   "annex_count": 0,
-  "import_method": "metadata-only",
-  "rights_note": "Textul legal nu este importat. Cele 80 de articole reprezintă articolele distincte din forma consolidată, inclusiv articolele cu indice. Legea nu conține o clauză globală explicită de intrare în vigoare, astfel că effective_date este omisă. Statusul rămâne unknown deoarece Portalul oferă forma consolidată și istoricul, fără o etichetă juridică explicită de status curent. HG nr. 395/2016 apare numai într-o notă jurisprudențială adăugată de Portal, nu în textul normativ propriu, și nu este modelată ca relație.",
+  "import_method": "official printable structural HTML → Markdown",
+  "rights_note": "Text integral importat din forma printabilă structurală oficială a Portalului Legislativ, consolidată la 06.04.2023, cu scripturile, stilurile, interfața și placeholder-ele de expandare excluse. Sunt păstrate cele 80 de articole distincte, inclusiv articolele cu indice, notele și enumerările. Blocul OFFICIAL_TEXT are SHA-256 49095cac570c9fa959a7404dfc7c1d5855282f31a284dfd48e19b24f22cc46a6. Legea nu conține o clauză globală explicită de intrare în vigoare, astfel că effective_date este omisă. Statusul rămâne unknown.",
   "relationships": [
     {
       "type": "references",
@@ -49,6 +49,6 @@
     "concesiuni-de-lucrări",
     "căi-de-atac",
     "contestații",
-    "metadata-only"
+    "contracte-sectoriale"
   ]
 }
