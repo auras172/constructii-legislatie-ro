@@ -1,7 +1,7 @@
 {
   "ocki_version": "1.0",
   "manifest_version": "1.0",
-  "generated_at": "2027-01-01T21:07:37.391Z",
+  "generated_at": "2027-01-02T10:16:46.838Z",
   "repository": {
     "name": "constructii-legislatie-ro",
     "slug": "constructii-legislatie-ro",
@@ -16,10 +16,10 @@
   },
   "content": {
     "acts_total": 306,
-    "acts_full_text": 83,
-    "acts_metadata_only": 223,
-    "article_anchors_total": 7150,
-    "import_logs_total": 346,
+    "acts_full_text": 84,
+    "acts_metadata_only": 222,
+    "article_anchors_total": 7252,
+    "import_logs_total": 347,
     "domains": [
       "anre",
       "autorizatii",
@@ -894,9 +894,9 @@
       "type": "lege",
       "domain": "mediu",
       "status": "unknown",
-      "import_method": "metadata-only",
+      "import_method": "full-text",
       "article_count": 102,
-      "anchor_count": 0,
+      "anchor_count": 102,
       "file": "legi/lege-138-2004.md",
       "metadata_file": "metadata/acts/lege-138-2004.json"
     },

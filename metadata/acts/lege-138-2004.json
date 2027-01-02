@@ -32,12 +32,12 @@
   "official_detail_url": "https://legislatie.just.ro/Public/DetaliiDocument/296149",
   "version_kind": "consolidat",
   "consolidated_as_of": "2025-04-18",
-  "last_checked": "2026-08-31",
+  "last_checked": "2027-01-02",
   "version": "forma republicată în M.Of. nr. 88/13.02.2009; consolidare Portal la 18.04.2025",
   "article_count": 102,
   "annex_count": 2,
-  "import_method": "metadata-only",
-  "rights_note": "Import metadata-only. Recordul curent Portal 296149 este consolidarea afișată la 18.04.2025 și indică forma republicată în M.Of. nr. 88 din 13.02.2009; publicarea inițială a Legii nr. 138/2004 este în M.Of. nr. 369 din 28.04.2004. Auditul final din 2026-08-30 a folosit User-Agent fallback după răspunsuri HTTP 403: detail 296149, 457220 bytes, SHA-256 419756c3650b03660bf5832035775b615108544e3d53488ab6159020baa992b3; forma printabilă curentă expusă de acesta, 00000G2ODVZCCGOZD6W0X9ZO7MYXFYJD, 368330 bytes, SHA-256 6e3910a554db3a1eb336a800fd4fb812efb7f7110a17bce4f592dfd11fb45a65. Portalul HTML și tokenurile formei printabile sunt dinamice, iar hashurile brute pot varia între retrieval-uri. Sursa confirmă 102 blocuri de articole și 2 anexe. Statusul curent și o regulă unică de intrare în vigoare nu sunt declarate explicit în forma auditată; effective_date este omisă. Actele modificatoare și notele istorice nu sunt importate ca noduri. Nu au fost importate full-text, PDF, DOCX, OCR, capturi sau binare.",
+  "import_method": "official printable structural HTML → Markdown",
+  "rights_note": "official_text_sha256: 44b8018f83d93de8fecad8cf29425923e2c5d0bc688c7bc994b9376f9203b5b8. Text integral importat din forma printabilă oficială a Portalului Legislativ, consolidarea afișată la 18.04.2025. Audit HTTP la 2027-01-02: detail brut 403 / text/html / 828 bytes / SHA-256 273932ef1a03c2cdd3dcb763a5ddd4f2cbc9c7594b0e158114530fc5e6fc11c4; detail User-Agent 200 / text/html; charset=utf-8 / 457886 bytes / SHA-256 25e97710e256e1967d27893af645fc5ead3633212a3fd2c044d63e30d9534dca. Forma printabilă indicată de detail: https://legislatie.just.ro/Public/FormaPrintabila/00000G12R8BJKM136D10M5UTW7I8ZTMH; brut 403 / text/html / 828 bytes / SHA-256 78d889b9d49b41f2a17974a45d42848af3de55fe91570f0e903488419eb9c5cd; User-Agent 200 / text/html; charset=utf-8 / 368996 bytes / SHA-256 7fbf22c6b83fa3882c14fb74fc58a6617b9a283684475be6473c02669e218e8e. Sursa confirmă 102 articole și 2 anexe. Statusul rămâne unknown, iar effective_date este omisă; relația references către lege-50-1991 este păstrată. Nu au fost importate PDF, DOCX, OCR, capturi sau binare.",
   "relationships": [
     {
       "type": "references",
